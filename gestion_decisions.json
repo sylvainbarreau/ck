@@ -7,9 +7,9 @@
         },
         "initialStack": ["stress éviter niveau+", "\n"],
         "siRien": null,
-        "defaut": ["Points d'expérience", "Renommée", "Légitimation", "légende", "Artefact", "stress descendre niveau 0", "obtenir mécène", 
-            "Activité/Contrat", "Redoutabilité", "emprisonner", "vassal non factiable", "éviter rivalité/rancune", "hameçon", " secret", "Recruter", "Développement", "Piété", "Prestige", "Or", "Trésor", "Fertilité comtale SI Nomade", "Troupeau", "Influence", "Mérite",
-            "Diminuer stress", "Provisions"],
+        "defaut": ["Points d'expérience", "Renommée", "Légitimation", "Légende", "Artefact", "Descendre Niveau 0 Stress", "Obtenir Mécène", 
+            "Activité/Contrat", "Redoutabilité", "Emprisonner", "Empêcher Factieux Vassal", "Eviter rivalité/rancune", "Hameçon", "Secret", "Recruter", "Développement", "Piété", "Prestige", "Or", "Trésor", "Fertilité comtale SI Nomade", "Troupeau", "Influence", "Epanouissement spirituel", "Mérite",
+            "Diminuer Stress", "Provisions"],
         "selonEtats": {
             "siRien": {
                 "decisions": [
