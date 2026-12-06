@@ -1,0 +1,24 @@
+{
+    "dec-rel-a": {
+        "lib": "Adopter le zoroastrisme",
+        "categorieDecision": null,
+        "positionVue": {
+            "categories": ["Décisions (et Contrats)","Décisions","Décisions religieuses"],
+            "idListe": "decRelig",
+            "precedent": null
+        },
+        "effetsPositifs": [],
+        "effetsNegatifs": ["Piété"]
+    },
+    "dec-p-rel-12": {
+        "lib": "Méditer dans l'isolement",
+        "categorieDecision": "Character - Religious decisions",
+        "positionVue": {
+            "categories": ["Décisions (et Contrats)","Décisions","Décisions religieuses"],
+            "idListe": "decRelig",
+            "precedent": "Adopter le zoroastrisme"
+        },
+        "effetsPositifs": ["Diminuer Stress", "Erudition"],
+        "effetsNegatifs": []
+    }
+}

@@ -15,7 +15,10 @@ const DECISIONS_FILES = [
     'decisions.json',
     'decisions_cour.json',
     'decisions_nom.json',
-    'decisions_activites.json'
+    'decisions_activites.json',
+    'decisions_pays.json',
+    'decisions_lutte.json',
+    'decisions_relig.json'
 ];
 
 /**

@@ -160,7 +160,7 @@
                     "\n",
                     "Santé",
                     "Provisions",
-                    "Diminuer stress",
+                    "Diminuer Stress",
                     "Opinion Médecin",
                     "Opinion Garde du corps",
                     "Opinion Conjoint",
@@ -252,7 +252,7 @@
                 "decisions": [
                     "Santé",
                     "Provisions",
-                    "Diminuer stress",
+                    "Diminuer Stress",
                     "Opinion Maître-espion",
                     "Opinion Garde du corps",
                     "Opinion Médecin personnel",
@@ -262,7 +262,7 @@
             },
             "stress": {
                 "decisions": [
-                    "Diminuer stress", "\n"
+                    "Diminuer Stress", "\n"
                 ],
                 "arret": false
             },

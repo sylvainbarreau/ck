@@ -1,0 +1,46 @@
+{
+    "dec-d-maj-2": {
+        "lib": "Agrandir le duché",
+        "categorieDecision": "Ruler - Major decisions",
+        "positionVue": {
+            "categories": ["Décisions (et Contrats)","Décisions","Décisions de pays"],
+            "idListe": "decPays",
+            "precedent": null
+        },
+        "effetsPositifs": ["Renommée"],
+        "effetsNegatifs": ["Prestige"]
+    },
+    "dec-d-maj-1": {
+        "lib": "Déplacer la capitale de jure",
+        "categorieDecision": "Ruler - Major decisions",
+        "positionVue": {
+            "categories": ["Décisions (et Contrats)","Décisions","Décisions de pays"],
+            "idListe": "decPays",
+            "precedent": "Agrandir le duché"
+        },
+        "effetsPositifs": ["Construire"],
+        "effetsNegatifs": ["Prestige"]
+    },
+    "dec-av-maj-15": {
+        "lib": "Adopter le mode de vie nomade",
+        "categorieDecision": "Adventurer - Major decisions",
+        "positionVue": {
+            "categories": ["Décisions (et Contrats)","Décisions","Décisions de pays"],
+            "idListe": "decPays",
+            "precedent": "Déplacer la capitale de jure"
+        },
+        "effetsPositifs": ["Troupeau"],
+        "effetsNegatifs": ["Prestige", "Provisions"]
+    },
+    "dec-av-maj-14": {
+        "lib": "Devenir marchand",
+        "categorieDecision": "Adventurer - Major decisions",
+        "positionVue": {
+            "categories": ["Décisions (et Contrats)","Décisions","Décisions de pays"],
+            "idListe": "decPays",
+            "precedent": "Adopter le mode de vie nomade"
+        },
+        "effetsPositifs": [],
+        "effetsNegatifs": ["Prestige", "Gloire"]
+    }
+}

@@ -1619,7 +1619,7 @@ function decisions(p, t=new Array(), o=null) {
         e.add("Prestige");
         e.add("Or");
         //e.add("influence");
-        e.add("Diminuer stress");
+        e.add("Diminuer Stress");
         e.add("Provisions");
         t.push(e);
         return t;
@@ -1740,7 +1740,7 @@ function decisions(p, t=new Array(), o=null) {
             eHeritier3.add("emprisonner SI Atout \"Sombres connaissances\" ET (NON aventurier OU Outils du tortionnaire)");
             eHeritier3.add("Santé");
             eHeritier3.add("Provisions");
-            eHeritier3.add("Diminuer stress");
+            eHeritier3.add("Diminuer Stress");
             eHeritier3.add("Opinion Médecin");
             eHeritier3.add("Opinion Garde du corps");
             eHeritier3.add("Opinion conjoint");
@@ -1859,13 +1859,13 @@ function decisions(p, t=new Array(), o=null) {
         case 'survie':
             let e14=new Set().add("Santé");
             e14.add("Provisions");
-            e14.add("Diminuer stress");
+            e14.add("Diminuer Stress");
 			e14.add("Opinion maître-espion");
 			e14.add("Opinion médecin");
             t.push(e14);
             return decisions(p.slice(1), t, o);
         case 'stress':
-            t.push(new Set().add("Diminuer stress"));
+            t.push(new Set().add("Diminuer Stress"));
             return decisions(p.slice(1), t, o);
         case 'prestige':
             let ePrestige=new Set().add("Prestige");
@@ -6166,9 +6166,6 @@ function evidence(id, texte, ttLeTps=false) {
     // Ruler - lutte ibérique
     liOuiNon("Parrainez les Sciences Juives", 'dec-d-ib-1', "A DEFINIR");
     liOuiNon("Construire des routes de pèlerinage", 'dec-d-ib-2', "A DEFINIR");
-    liOuiNon("Mettre un pied en Ibérie", 'dec-d-ib-3', decisionOuNon(decisionsResult,
-        new Set(["Légende"]),
-        null));
     // Character - Décisions mineures
     liOuiNon("Adopter la culture locale", 'dec-p-1', decisionOuNon(decisionsResult,
         null,
@@ -6178,22 +6175,19 @@ function evidence(id, texte, ttLeTps=false) {
         new Set(["Piété"])));
        // chat de compagnie, chien de compagnie
     liOuiNon("Caresser ...", 'dec-p-3', decisionOuNon(decisionsResult,
-        new Set(["Diminuer stress"]),
+        new Set(["Diminuer Stress"]),
         null));
     liOuiNon("Renoncer à l'héritage", 'dec-p-5', decisionOuNon(decisionsResult,
-            new Set(["Diminuer stress"]),
+            new Set(["Diminuer Stress"]),
             new Set(["Construire", "Prestige", "Progression succession"])));
-    liOuiNon("Méditer dans l'isolement", 'dec-p-6', decisionOuNon(decisionsResult,
-                new Set(["Diminuer stress", "Erudition"]),
-                new Set(["Diplomatie", "Martialité", "Intendance", "Intrigue"])));
     liOuiNon("Tenter de se suicider", 'dec-p-7', decisionOuNon(decisionsResult,
                     null,
                     new Set(["Piété"])));
     liOuiNon("Manger votre fromage", 'dec-p-8', decisionOuNon(decisionsResult,
-        new Set(["Diminuer stress"]),
+        new Set(["Diminuer Stress"]),
         new Set(["Artefact"])));
     liOuiNon("Manger votre fromage", 'dec-p-8', decisionOuNon(decisionsResult,
-        new Set(["Diminuer stress"]),
+        new Set(["Diminuer Stress"]),
         new Set(["Artefact"])));
     liOuiNon("Élever une pierre runique", 'dec-p-9', "A DEFINIR");
     liOuiNon("Offrez à votre ancêtre une sépulture céleste", 'dec-p-10', "A DEFINIR");
@@ -6220,7 +6214,7 @@ function evidence(id, texte, ttLeTps=false) {
         null,
         null));
     liOuiNon("Vivre la communion mystique", 'dec-p-tr-2', decisionOuNon(decisionsResult,
-        new Set(["Erudition", "Martialité", "Diminuer stress"]),
+        new Set(["Erudition", "Martialité", "Diminuer Stress"]),
         new Set(["Piété"])));
     liOuiNon("Étudier l'art de l'intrigue", 'dec-p-tr-3', decisionOuNon(decisionsResult,
         new Set(["Opinion vassal direct ou courtisan ou invité CIBLE-S"]),
@@ -6234,42 +6228,40 @@ function evidence(id, texte, ttLeTps=false) {
     // Character - Décisions mineures - traits - Coping actions
     liOuiNon("Confesser", 'dec-p-tr-cop-1', "A DEFINIR");
     liOuiNon("Consommer des gâteaux au haschisch", 'dec-p-tr-cop-2', decisionOuNon(decisionsResult,
-        new Set(["Diminuer stress"]),
+        new Set(["Diminuer Stress"]),
         new Set(["Intendance", "Erudition"])));
     liOuiNon("Faire la charité", 'dec-p-tr-cop-3', decisionOuNon(decisionsResult,
-        new Set(["Diminuer stress"]),
+        new Set(["Diminuer Stress"]),
         new Set(["Or"])));
     liOuiNon("S'adonner à la flagellation", 'dec-p-tr-cop-4', decisionOuNon(decisionsResult,
-        new Set(["Diminuer stress"]),
+        new Set(["Diminuer Stress"]),
         new Set(["Martialité", "Intrigue", "Prouesse", "Santé", "Redoutabilité"])));
     liOuiNon("Faites-vous plaisir en buvant", 'dec-p-tr-cop-5', decisionOuNon(decisionsResult,
-            new Set(["Diminuer stress"]),
+            new Set(["Diminuer Stress"]),
             new Set(["Prestige"])));
     liOuiNon("Faites-vous plaisir avec la nourriture", 'dec-p-tr-cop-6', "A DEFINIR");
     liOuiNon("Déchaînez-vous", 'dec-p-tr-cop-7', "A DEFINIR");
     liOuiNon("S'isoler", 'dec-p-tr-cop-8', decisionOuNon(decisionsResult,
-        new Set(["Diminuer stress"]),
+        new Set(["Diminuer Stress"]),
         new Set(["Prestige"])));
     liOuiNon("Eviter la nourriture", 'dec-p-tr-cop-9', decisionOuNon(decisionsResult,
-        new Set(["Diminuer stress"]),
+        new Set(["Diminuer Stress"]),
         new Set(["Prouesse", "Santé"]))); //"Shun Food"
     liOuiNon("Aller dans un lupanar", 'dec-p-tr-cop-14', decisionOuNon(decisionsResult,
-        new Set(["Diminuer stress"]),
+        new Set(["Diminuer Stress"]),
         new Set(["Or"])));
     liOuiNon("Se confier", 'dec-p-tr-cop-10', decisionOuNon(decisionsResult,
-        new Set(["Diminuer stress"]),
+        new Set(["Diminuer Stress"]),
         new Set(["Opinion"])));
     liOuiNon("Visiter le marché", 'dec-p-tr-cop-11', decisionOuNon(decisionsResult,
-        new Set(["Diminuer stress"]),
+        new Set(["Diminuer Stress"]),
         new Set(["Or"])));
     liOuiNon("Évacuer le stress", 'dec-p-tr-cop-12', decisionOuNon(decisionsResult,
-        new Set(["Diminuer stress"]),
+        new Set(["Diminuer Stress"]),
         new Set(["Opinion"])));
     liOuiNon("Écrivez vos pensées", 'dec-p-tr-cop-13', "A DEFINIR");
     // Character - Struggle decisions
     liOuiNon("Announce Opposition to Caliphate", 'dec-p-s-1', "A DEFINIR");
-    liOuiNon("Become Caliphal Supporter", 'dec-p-s-2', "A DEFINIR");
-    liOuiNon("Déclarer sa position dans l'intermezzo iranien", 'dec-p-s-3', "A DEFINIR");
     // Character - Administrative decisions
     liOuiNon("Changer les aspirations impériales", 'dec-p-adm-1', "A DEFINIR");
     liOuiNon("Rassembler le soutien des factions", 'dec-p-adm-2', "A DEFINIR");
@@ -6315,7 +6307,7 @@ function evidence(id, texte, ttLeTps=false) {
             new Set(["Or", "Prestige"])));
     liOuiNon("La voie ... - l'ascension", 'dec-a-maj-5', decisionOuNon(decisionsResult,
             new Set(["Martialité", "Prouesse"]),
-            new Set(["Piété", "Diminuer stress"])));
+            new Set(["Piété", "Diminuer Stress"])));
     liOuiNon("La voie ... - le prélude", 'dec-a-maj-6', "A DEFINIR");
     liOuiNon('Fonder une propriété', 'dec-a-maj-7', decisionOuNon(decisionsResult,
             new Set(["Contrôle SI &lt;100", "Construire"]),
@@ -6337,11 +6329,11 @@ function evidence(id, texte, ttLeTps=false) {
                 null));
     liOuiNon("Adopter un chien de chenil", 'dec-a-min-3', "A DEFINIR");
     liOuiNon('Humilier le larbin', 'dec-a-min-4', decisionOuNon(decisionsResult,
-                    new Set(["Diminuer stress", "Redoutabilité"]),
+                    new Set(["Diminuer Stress", "Redoutabilité"]),
                     new Set(["Prestige"])));
     liOuiNon("Inviter des poètes", 'dec-a-min-5', "A DEFINIR");
     liOuiNon('A la pêche', 'dec-a-min-6', decisionOuNon(decisionsResult,
-                        new Set(["Diminuer stress", "Provisions"]),
+                        new Set(["Diminuer Stress", "Provisions"]),
                         null));
     // Adventurer - Hasan Story decisions
     liOuiNon("Évangéliser la foi", 'dec-a-h-1', "A DEFINIR");
@@ -6354,12 +6346,6 @@ function evidence(id, texte, ttLeTps=false) {
         null, //Prestige
         null, //Prestige
         new Set(["Renommée"])));
-    liOuiNon('Déplacer la capitale de jure', 'dec-d-maj-1', decisionOuNon(decisionsResult,
-            new Set(["Construire"]),
-            new Set(["Prestige"])));
-    liOuiNon('Agrandir le duché', 'dec-d-maj-2', decisionOuNon(decisionsResult,
-            new Set(["Renommée"]),
-            new Set(["Prestige"])));
     // ?
     liOuiNon("Allumer le feu royal", 'dec-x', decisionOuNon(decisionsResult,
         new Set(["Renommée", "Santé"]),
@@ -6367,24 +6353,21 @@ function evidence(id, texte, ttLeTps=false) {
     // ?
     liOuiNon("Perdre du poids", 'dec-y', decisionOuNon(decisionsResult,
         new Set(["Santé"]),
-        new Set(["Diminuer stress"])));
+        new Set(["Diminuer Stress"])));
     liOuiNon("Arrêter de perdre du poids", 'dec-y0', decisionOuNon(decisionsResult,
-            new Set(["Diminuer stress"]),
+            new Set(["Diminuer Stress"]),
             null));
     // ?
     liOuiNon("Rites de passage", 'dec-z', decisionOuNon(decisionsResult,
-        new Set(["Points d'expérience", "Diplomatie", "Martialité", "Intendance", "Intrigue", "Erudition", "Diminuer stress"]),
+        new Set(["Points d'expérience", "Diplomatie", "Martialité", "Intendance", "Intrigue", "Erudition", "Diminuer Stress"]),
         new Set(["Or", "Prestige"])));
     // ?
     liOuiNon("Être diverti par le bouffon de la Cour", 'dec-a', decisionOuNon(decisionsResult,
-        new Set(["Diminuer stress"]),
+        new Set(["Diminuer Stress"]),
         null));
     liOuiNon("Avouer", 'dec-b', decisionOuNon(decisionsResult,
-        new Set(["Diminuer stress"]),
+        new Set(["Diminuer Stress"]),
         new Set(["Opinion"])));
-    liOuiNon("Adopter le mode de vie nomade", 'dec-c', decisionOuNon(decisionsResult,
-        new Set(["Or", "Augmenter Hommes d'armes", "Redoutabilité", /* titre comtal */"Construire", "Recruter"]),
-        new Set(["Prestige"])));
     liOuiNon("Perpétuer l'héritage de la Maison ...", 'dec-d', decisionOuNon(decisionsResult,
         new Set(["Légitimation", "Augmenter levées", /*"Prestige",*/ "Provisions"]),
         new Set(["Prestige"])));
@@ -6414,14 +6397,10 @@ function evidence(id, texte, ttLeTps=false) {
     liDec('decImp', 'dec-a-maj-5');
     liDec('decImp', 'dec-a-maj-7');
     liDec('decImp', 'dec-a-maj-8'); //Enrôler les exclus
-    liDec('decImp', 'dec-c'); //Adopter le mode de vie nomade", 'dec-c
     liDec('decImp', 'dec-a-maj-11'); //Mesures désespérées - Abattage des animaux
     liDec('decImp', 'dec-d'); //Perpétuer l'héritage de la Maison ...", 'dec-d
-    // Affichage Pays
-    liDec('decPays', 'dec-d-maj-2'); //Agrandir le duché
-    liDec('decPays', 'dec-d-maj-1'); //Déplacer la capitale de jure
-    // Affichage Décisions ibériques
-    liDec('decLutte', 'dec-d-ib-3'); //Mettre un pied en Ibérie
+    // Affichage Décisions de pays : voir decisions_pays.json
+    // Affichage Décisions de lutte : voir decisions_lutte.json
     // Affichage Décisions administratives
     liDec('decAdm', 'dec-p-adm-build-4'); //Commander une icône
     // Affichage Décisions d'aventurier
@@ -6455,7 +6434,6 @@ function evidence(id, texte, ttLeTps=false) {
     liDec('dec', 'dec-p-1'); //Adopter la culture locale
     liDec('dec', 'dec-p-tr-cop-5'); //Faites-vous plaisir en buvant 'dec-p-tr-cop-5'
     liDec('dec', 'dec-d-min-18'); //Amnistier les faux convertis 'dec-d-min-18'
-    liDec('dec', 'dec-p-6'); //Méditer dans l'isolement
     liDec('dec', 'dec-d-min-seign-0'); //Demander audience au ...", 'dec-d-min-seign-0
     liDec('dec', 'dec-p-tr-cop-14'); //Aller dans un lupanar
     liDec('dec', 'dec-p-tr-cop-3'); //Faire la charité", 'dec-p-tr-cop-3

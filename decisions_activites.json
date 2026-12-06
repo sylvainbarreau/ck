@@ -7,7 +7,7 @@
             "idListe": "activitesGrand",
             "precedent": null
         },
-        "effetsPositifs": ["Contrôle SI <100", "Opinion comtale", "Légitimation", "Diminuer stress", "Prestige"],
+        "effetsPositifs": ["Contrôle SI <100", "Opinion comtale", "Légitimation", "Diminuer Stress", "Prestige"],
         "effetsNegatifs": ["Or"]
     },
     "act-g-0": {
@@ -18,7 +18,7 @@
             "idListe": "activitesGrand",
             "precedent": "Grande tournée"
         },
-        "effetsPositifs": ["Prestige", "Légitimation", "Diminuer stress"],
+        "effetsPositifs": ["Prestige", "Légitimation", "Diminuer Stress"],
         "effetsNegatifs": ["Or"]
     },
     "act-g-2": {
@@ -28,7 +28,7 @@
             "idListe": "activitesGrand",
             "precedent": "Grande tournée"
         },
-        "effetsPositifs": ["Prestige", "Légitimation", "diminuer stress", "Diplomatie", "Intrigue", "Renommée", "Intendance"],
+        "effetsPositifs": ["Prestige", "Légitimation", "Diminuer Stress", "Diplomatie", "Intrigue", "Renommée", "Intendance"],
         "effetsNegatifs": ["Or"]
     },
     "act-1": {
@@ -50,7 +50,7 @@
             "idListe": "activites",
             "precedent": null
         },
-        "effetsPositifs": ["Prestige", "Légitimation", "Diminuer stress", "Intrigue"],
+        "effetsPositifs": ["Prestige", "Légitimation", "Diminuer Stress", "Intrigue"],
         "effetsNegatifs": ["Or"]
     },
     "act-7": {
@@ -61,7 +61,7 @@
             "idListe": "activites",
             "precedent": "Festin"
         },
-        "effetsPositifs": ["Diminuer stress", "Piété", "Légitimation"],
+        "effetsPositifs": ["Diminuer Stress", "Piété", "Légitimation"],
         "effetsNegatifs": ["Or"]
     },
     "act-2": {
@@ -72,7 +72,7 @@
             "idListe": "activites",
             "precedent": "Funérailles"
         },
-        "effetsPositifs": ["Diminuer stress", "Provisions", "Diplomatie", "Martialité", "Intendance", "Intrigue", "Erudition", "Construire", "Artefact", "Recruter"],
+        "effetsPositifs": ["Diminuer Stress", "Provisions", "Diplomatie", "Martialité", "Intendance", "Intrigue", "Erudition", "Construire", "Artefact", "Recruter"],
         "effetsNegatifs": ["Or"]
     },
     "act-3": {
@@ -83,7 +83,7 @@
             "idListe": "activites",
             "precedent": "Fête de camp"
         },
-        "effetsPositifs": ["Diminuer stress", "gloire", "Erudition"],
+        "effetsPositifs": ["Diminuer Stress", "gloire", "Erudition"],
         "effetsNegatifs": ["Or"]
     },
     "act-4": {
@@ -94,7 +94,7 @@
             "idListe": "activites",
             "precedent": "Randonnée"
         },
-        "effetsPositifs": ["Prestige", "Provisions", "Artefact", "Légende", "Légitimation", "diminuer stress", "Prouesse", "Redoutabilité SI Nomade"],
+        "effetsPositifs": ["Prestige", "Provisions", "Artefact", "Légende", "Légitimation", "Diminuer Stress", "Prouesse", "Redoutabilité SI Nomade"],
         "effetsNegatifs": ["Or", "Troupeau"]
     },
     "act-8": {
@@ -127,7 +127,7 @@
             "idListe": "activites",
             "precedent": "Expédition vers un monument"
         },
-        "effetsPositifs": ["Piété", "Légitimation", "Diminuer stress", "Eviter Gibier de potence", "Construire"],
+        "effetsPositifs": ["Piété", "Légitimation", "Diminuer Stress", "Eviter Gibier de potence", "Construire"],
         "effetsNegatifs": ["Or"]
     },
     "act-9": {

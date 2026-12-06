@@ -1,0 +1,35 @@
+{
+    "dec-d-ib-3": {
+        "lib": "Mettre un pied en Ibérie",
+        "categorieDecision": "Ruler - lutte ibérique",
+        "positionVue": {
+            "categories": ["Décisions (et Contrats)","Décisions","Décisions de lutte"],
+            "idListe": "decLutte",
+            "precedent": null
+        },
+        "effetsPositifs": ["Légende"],
+        "effetsNegatifs": []
+    },
+    "dec-p-lut-3": {
+        "lib": "Déclarer sa position dans l'interrègne iranien",
+        "categorieDecision": "Character - Struggle decisions",
+        "positionVue": {
+            "categories": ["Décisions (et Contrats)","Décisions","Décisions de lutte"],
+            "idListe": "decLutte",
+            "precedent": "Mettre un pied en Ibérie"
+        },
+        "effetsPositifs": ["Prestige"],
+        "effetsNegatifs": ["Piété"]
+    },
+    "dec-c-s-2": {
+        "lib": "Devenir partisan du calife",
+        "categorieDecision": "Character - Struggle decisions",
+        "positionVue": {
+            "categories": ["Décisions (et Contrats)","Décisions","Décisions de lutte"],
+            "idListe": "decLutte",
+            "precedent": "Déclarer sa position dans l'interrègne iranien"
+        },
+        "effetsPositifs": ["Erudition", "Diplomatie", "Prestige"],
+        "effetsNegatifs": ["Piété"]
+    }
+}

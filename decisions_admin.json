@@ -84,7 +84,7 @@
             "idListe": "decAdm",
             "precedent": "Se retirer de la direction de la Maison ..."
         },
-        "effetsPositifs": ["Diminuer stress"],
+        "effetsPositifs": ["Diminuer Stress"],
         "effetsNegatifs": ["Influence"]
     }
 }
