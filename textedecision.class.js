@@ -49,8 +49,9 @@ class TexteDecision {
         const partieAvantSi = siIndex !== -1 ? texte.substring(0, siIndex) : texte;
         const partieApresSi = siIndex !== -1 ? texte.substring(siIndex + 4) : '';
 
-        // Extraire la cible (mots en MAJUSCULES consécutifs)
-        const cibleMatch = partieAvantSi.match(/\b[A-Z][A-Z\s]+(?=\s*$|\s*SI)/);
+        // Extraire la cible (mots en MAJUSCULES consécutifs, suffixe pluriel -S optionnel)
+        // SI doit être un mot entier, sinon le "SI" de "SUCCESSION" est pris pour l'opérateur
+        const cibleMatch = partieAvantSi.match(/\b[A-Z][A-Z\s]+(?:-S)?(?=\s*$|\s+SI\b)/);
         this.cible = cibleMatch ? cibleMatch[0].trim() : null;
 
         // Extraire le texteId (tout avant la cible)
