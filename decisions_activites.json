@@ -7,7 +7,7 @@
             "idListe": "activitesGrand",
             "precedent": null
         },
-        "effetsPositifs": ["Contrôle SI <100", "Opinion comtale", "Légitimation", "Diminuer Stress", "Prestige"],
+        "effetsPositifs": ["Contrôle SI <100", "Opinion populaire COMTE", "Légitimation", "Diminuer Stress", "Prestige"],
         "effetsNegatifs": ["Or"]
     },
     "act-g-0": {
@@ -53,13 +53,24 @@
         "effetsPositifs": ["Prestige", "Légitimation", "Diminuer Stress", "Intrigue"],
         "effetsNegatifs": ["Or"]
     },
+    "act-10": {
+        "lib": "Fête",
+        "categorieDecision": "Activités",
+        "positionVue": {
+            "categories": ["Activités"],
+            "idListe": "activites",
+            "precedent": "Festin"
+        },
+        "effetsPositifs": ["Prestige", "Piété", "Diminuer Stress", "Contrôle SI <100", "Prospérité comtale", "Opinion populaire COMTE"],
+        "effetsNegatifs": ["Or"]
+    },
     "act-7": {
         "lib": "Funérailles",
         "categorieDecision": "Activités",
         "positionVue": {
             "categories": ["Activités"],
             "idListe": "activites",
-            "precedent": "Festin"
+            "precedent": "Fête"
         },
         "effetsPositifs": ["Diminuer Stress", "Piété", "Légitimation"],
         "effetsNegatifs": ["Or"]
@@ -105,7 +116,7 @@
             "idListe": "activites",
             "precedent": "Chasse"
         },
-        "effetsPositifs": ["Développement", "Contrôle SI <100", "Augmenter levées", "Opinion"],
+        "effetsPositifs": ["Prospérité comtale", "Contrôle SI <100", "Augmenter levées", "Opinion"],
         "effetsNegatifs": ["Or"]
     },
     "act-5": {

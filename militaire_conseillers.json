@@ -502,15 +502,20 @@
             "categories": ["Conseillers"],
             "idElement": "religieuxResult"
         },
+        "options": ["Fabriquer une revendication comtale", "Convertir le comté", "Améliorer les relations religieuses", "Développer les localités dans le comté"],
+        "optionsCommentaires": ["Fabriquer une revendication comtale",
+            "Convertir le comté",
+            "Améliorer les relations religieuses",
+            "Développer les localités dans le comté +levées"],
         "siRien": "Fabriquer une revendication comtale",
         "defaut": "Améliorer les relations religieuses",
         "selonEtats": {
             "guerre": {
-                "decisions": ["Convertir le comté SI Augmentation des levées comtales", "Convertir le comté SI Augmentation du développement comtal"],
+                "decisions": ["Développer les localités dans le comté", "Convertir le comté SI Augmentation des levées comtales", "Convertir le comté SI Augmentation de la prospérité comtale"],
                 "arret": false
             },
             "declarationGuerre": {
-                "decisions": ["Convertir le comté SI Augmentation des levées comtales", "Convertir le comté SI Augmentation du développement comtal"],
+                "decisions": ["Développer les localités dans le comté", "Convertir le comté SI Augmentation des levées comtales", "Convertir le comté SI Augmentation de la prospérité comtale"],
                 "arret": false
             },
             "vassalAInfluencer": {
@@ -518,23 +523,23 @@
                 "arret": false
             },
             "vassalSOppose": {
-                "decisions": ["Améliorer les relations religieuses SI Augmentation de l'opinion vassale", "Convertir le comté SI Augmentation du développement comtal"],
+                "decisions": ["Améliorer les relations religieuses SI Augmentation de l'opinion vassale", "Convertir le comté SI Augmentation de la prospérité comtale"],
                 "arret": false
             },
             "vassal": {
-                "decisions": ["Améliorer les relations religieuses SI Augmentation de l'opinion vassale", "Convertir le comté SI Augmentation du développement comtal"],
+                "decisions": ["Améliorer les relations religieuses SI Augmentation de l'opinion vassale", "Convertir le comté SI Augmentation de la prospérité comtale"],
                 "arret": false
             },
             "perteTerresRevoquer": {
-                "decisions": ["Améliorer les relations religieuses SI Augmentation de l'opinion vassale", "Convertir le comté SI Augmentation du développement comtal"],
+                "decisions": ["Améliorer les relations religieuses SI Augmentation de l'opinion vassale", "Convertir le comté SI Augmentation de la prospérité comtale"],
                 "arret": false
             },
             "revenu": {
-                "decisions": ["Convertir le comté SI Augmentation du développement comtal"],
+                "decisions": ["Convertir le comté SI Augmentation de la prospérité comtale"],
                 "arret": false
             },
             "rancon": {
-                "decisions": ["Convertir le comté SI Augmentation du développement comtal"],
+                "decisions": ["Convertir le comté SI Augmentation de la prospérité comtale"],
                 "arret": false
             },
             "aInfluencer": {
@@ -554,15 +559,15 @@
                 "arret": false
             },
             "factionPop": {
-                "decisions": ["Convertir le comté LUI SI Augmentation de l'opinion comtale"],
+                "decisions": ["Convertir le comté COMTE SI Augmentation de l'opinion comtale"],
                 "arret": false
             },
             "agent": {
-                "decisions": ["Convertir le comté SI Augmentation du développement comtal", "Améliorer les relations religieuses"],
+                "decisions": ["Convertir le comté SI Augmentation de la prospérité comtale", "Améliorer les relations religieuses"],
                 "arret": true
             },
             "prison": {
-                "decisions": ["Améliorer les relations religieuses SI Augmentation de l'opinion vassale PRISONNIER-S", "Convertir le comté SI Augmentation des levées comtales", "Convertir le comté SI Augmentation du développement comtal"],
+                "decisions": ["Améliorer les relations religieuses SI Augmentation de l'opinion vassale PRISONNIER-S", "Convertir le comté SI Augmentation des levées comtales", "Convertir le comté SI Augmentation de la prospérité comtale"],
                 "arret": false
             },
             "chevalierPartisan": { "decisions": [], "arret": true },
@@ -588,27 +593,27 @@
             "categories": ["Conseillers"],
             "idElement": "intendantResult"
         },
-        "siRien": ["Convaincre le territoire de jure", "Augmenter le développement comtal"],
-        "defaut": ["Convaincre le territoire de jure", "Augmenter le développement comtal"],
+        "siRien": ["Convaincre le territoire de jure", "Augmenter la prospérité comtale"],
+        "defaut": ["Convaincre le territoire de jure", "Augmenter la prospérité comtale"],
         "selonEtats": {
             "controle": {
-                "decisions": ["Augmenter le développement comtal SI Contrôle accru"],
+                "decisions": ["Augmenter la prospérité comtale SI Contrôle accru"],
                 "arret": false
             },
             "guerre": {
-                "decisions": ["Augmenter le développement comtal"],
+                "decisions": ["Augmenter la prospérité comtale"],
                 "arret": true
             },
             "declarationGuerre": {
-                "decisions": ["Augmenter le développement comtal"],
+                "decisions": ["Augmenter la prospérité comtale"],
                 "arret": true
             },
             "revenu": {
-                "decisions": ["Collecter les impôts"],
+                "decisions": ["Gérer les possessions"],
                 "arret": true
             },
             "rancon": {
-                "decisions": ["Collecter les impôts"],
+                "decisions": ["Gérer les possessions"],
                 "arret": true
             },
             "aInfluencer": {
@@ -616,7 +621,7 @@
                 "arret": false
             },
             "vassalSOppose": {
-                "decisions": ["Promouvoir l'acceptation culturelle SI Opinion améliorée FACTIEUX", "Collecter les impôts"],
+                "decisions": ["Promouvoir l'acceptation culturelle SI Opinion améliorée FACTIEUX", "Gérer les possessions"],
                 "arret": true
             },
             "vassalAInfluencer": {
@@ -636,11 +641,11 @@
                 "arret": false
             },
             "perteTerresRevoquer": {
-                "decisions": ["Convaincre le territoire de jure SI Gain de prestige", "Promouvoir l'acceptation culturelle VASSAL A REVOQUER-S SI Opinion améliorée", "Collecter les impôts"],
+                "decisions": ["Convaincre le territoire de jure SI Gain de prestige", "Promouvoir l'acceptation culturelle VASSAL A REVOQUER-S SI Opinion améliorée", "Gérer les possessions"],
                 "arret": true
             },
             "agent": {
-                "decisions": ["Promouvoir l'acceptation culturelle SI Opinion améliorée vassal direct ou courtisan ou invité CIBLE-S", "Convaincre le territoire de jure SI Gain de prestige", "Collecter les impôts"],
+                "decisions": ["Promouvoir l'acceptation culturelle SI Opinion améliorée vassal direct ou courtisan ou invité CIBLE-S", "Convaincre le territoire de jure SI Gain de prestige", "Gérer les possessions"],
                 "arret": true
             },
             "prestige": {
@@ -656,7 +661,7 @@
                 "arret": false
             },
             "prison": {
-                "decisions": ["Convaincre le territoire de jure SI Gain de prestige", "Promouvoir l'acceptation culturelle SI Opinion améliorée", "Augmenter le développement comtal"],
+                "decisions": ["Convaincre le territoire de jure SI Gain de prestige", "Promouvoir l'acceptation culturelle SI Opinion améliorée", "Augmenter la prospérité comtale"],
                 "arret": true
             },
             "chevalierPartisan": { "decisions": [], "arret": true },

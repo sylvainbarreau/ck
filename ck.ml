@@ -51,7 +51,7 @@ let rec conseillerReligieux p =
   | pp :: suite ->
       if pp = P(Guerre) || pp=S(DeclarationGuerre) then "Convertir le comté, si Augmentation des levées comtales" ^ " SINON " ^ conseillerReligieux suite 
       else if pp=S(VassalAInfluencer) then "Améliorer les relations religieuses, si Augmentation de l'opinion vassale " ^ conseillerReligieux suite
-      else if pp=S(Revenu) then "Convertir le comté, si Augmentation du développement comtal SINON " ^ conseillerReligieux suite
+      else if pp=S(Revenu) then "Convertir le comté, si Augmentation de la prospérité comtale SINON " ^ conseillerReligieux suite
       else conseillerReligieux suite
 let rec chancelier p =
   match p with
@@ -74,11 +74,11 @@ let rec marechal p =
       else marechal suite
 let rec intendant p =
   match p with
-  | [] -> "Augmenter le développement comtal"
+  | [] -> "Augmenter la prospérité comtale"
   | pp :: suite ->
-      if pp=S(Controle) then "Augmenter le développement comtal, si Contrôle accru SINON " ^ intendant suite
+      if pp=S(Controle) then "Augmenter la prospérité comtale, si Contrôle accru SINON " ^ intendant suite
       else if pp=P(Guerre) then "Promouvoir la culture, si Augmentation des levées SINON " ^ intendant suite
-      else if pp=S(Revenu) then "Collecter les impôts"
+      else if pp=S(Revenu) then "Gérer les possessions"
       else intendant suite
 let rec maitreEspion p =
   match p with

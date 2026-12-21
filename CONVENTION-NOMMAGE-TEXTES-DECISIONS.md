@@ -1239,7 +1239,7 @@ Objectif: maximiser la lisibilité front et la stabilité des comparaisons sensi
 - gestion_decisions.json | decisions.defaut[12] | hameçon
 - gestion_decisions.json | decisions.defaut[13] |  secret
 - gestion_decisions.json | decisions.defaut[14] | Recruter
-- gestion_decisions.json | decisions.defaut[15] | Développement
+- gestion_decisions.json | decisions.defaut[15] | Prospérité comtale
 - gestion_decisions.json | decisions.defaut[16] | Piété
 - gestion_decisions.json | decisions.defaut[17] | Prestige
 - gestion_decisions.json | decisions.defaut[18] | Or
@@ -1291,10 +1291,10 @@ Objectif: maximiser la lisibilité front et la stabilité des comparaisons sensi
 - gestion_decisions.json | decisions.selonEtats.agent.decisions[6] | Or
 - gestion_decisions.json | decisions.selonEtats.agent.decisions[7] | hameçon OU secret SI Atout "Obligations en or"
 - gestion_decisions.json | decisions.selonEtats.agent.decisions[7] | hameçon OU secret SI Atout "Obligations en or"
-- gestion_decisions.json | decisions.selonEtats.agent.decisions[8] | contrôle SI <100
-- gestion_decisions.json | decisions.selonEtats.agent.decisions[8] | contrôle SI <100
-- gestion_decisions.json | decisions.selonEtats.agent.decisions[9] | Développement
-- gestion_decisions.json | decisions.selonEtats.agent.decisions[9] | Développement
+- gestion_decisions.json | decisions.selonEtats.agent.decisions[8] | Contrôle SI <100
+- gestion_decisions.json | decisions.selonEtats.agent.decisions[8] | Contrôle SI <100
+- gestion_decisions.json | decisions.selonEtats.agent.decisions[9] | Prospérité comtale
+- gestion_decisions.json | decisions.selonEtats.agent.decisions[9] | Prospérité comtale
 - gestion_decisions.json | decisions.selonEtats.aInfluencer.decisions[0] | Opinion ALLIE POTENTIEL-S
 - gestion_decisions.json | decisions.selonEtats.aInfluencer.decisions[0] | Opinion ALLIE POTENTIEL-S
 - gestion_decisions.json | decisions.selonEtats.aInfluencer.decisions[1] | Diplomatie
@@ -1325,8 +1325,8 @@ Objectif: maximiser la lisibilité front et la stabilité des comparaisons sensi
 - gestion_decisions.json | decisions.selonEtats.conseiller.decisions[1] | hameçon OU secret SI recrutable
 - gestion_decisions.json | decisions.selonEtats.conseiller.decisions[2] | emprisonner SI recrutable
 - gestion_decisions.json | decisions.selonEtats.conseiller.decisions[2] | emprisonner SI recrutable
-- gestion_decisions.json | decisions.selonEtats.controle.decisions[0] | contrôle
-- gestion_decisions.json | decisions.selonEtats.controle.decisions[0] | contrôle
+- gestion_decisions.json | decisions.selonEtats.controle.decisions[0] | Contrôle SI <100
+- gestion_decisions.json | decisions.selonEtats.controle.decisions[0] | Contrôle SI <100
 - gestion_decisions.json | decisions.selonEtats.controle.decisions[1] | Martialité
 - gestion_decisions.json | decisions.selonEtats.controle.decisions[1] | Martialité
 - gestion_decisions.json | decisions.selonEtats.cultInnov.decisions[0] | Erudition SI Chef culturel
@@ -1343,10 +1343,10 @@ Objectif: maximiser la lisibilité front et la stabilité des comparaisons sensi
 - gestion_decisions.json | decisions.selonEtats.declarationGuerre.decisions[1] | Augmenter levées
 - gestion_decisions.json | decisions.selonEtats.declarationGuerre.decisions[2] | Influence
 - gestion_decisions.json | decisions.selonEtats.declarationGuerre.decisions[2] | Influence
-- gestion_decisions.json | decisions.selonEtats.declarationGuerre.decisions[3] | contrôle SI <100
-- gestion_decisions.json | decisions.selonEtats.declarationGuerre.decisions[3] | contrôle SI <100
-- gestion_decisions.json | decisions.selonEtats.declarationGuerre.decisions[4] | Développement
-- gestion_decisions.json | decisions.selonEtats.declarationGuerre.decisions[4] | Développement
+- gestion_decisions.json | decisions.selonEtats.declarationGuerre.decisions[3] | Contrôle SI <100
+- gestion_decisions.json | decisions.selonEtats.declarationGuerre.decisions[3] | Contrôle SI <100
+- gestion_decisions.json | decisions.selonEtats.declarationGuerre.decisions[4] | Prospérité comtale
+- gestion_decisions.json | decisions.selonEtats.declarationGuerre.decisions[4] | Prospérité comtale
 - gestion_decisions.json | decisions.selonEtats.declarationGuerre.decisions[5] | Recruter chevalier
 - gestion_decisions.json | decisions.selonEtats.declarationGuerre.decisions[5] | Recruter chevalier
 - gestion_decisions.json | decisions.selonEtats.declarationGuerre.decisions[6] | emprisonner SI chevalier possible
@@ -1453,8 +1453,8 @@ Objectif: maximiser la lisibilité front et la stabilité des comparaisons sensi
 - gestion_decisions.json | decisions.selonEtats.factionFoi.decisions[1] | Piété
 - gestion_decisions.json | decisions.selonEtats.factionFoi.decisions[2] | Erudition
 - gestion_decisions.json | decisions.selonEtats.factionFoi.decisions[2] | Erudition
-- gestion_decisions.json | decisions.selonEtats.factionPop.decisions[0] | Opinion comtale COMTE
-- gestion_decisions.json | decisions.selonEtats.factionPop.decisions[0] | Opinion comtale COMTE
+- gestion_decisions.json | decisions.selonEtats.factionPop.decisions[0] | Opinion populaire COMTE
+- gestion_decisions.json | decisions.selonEtats.factionPop.decisions[0] | Opinion populaire COMTE
 - gestion_decisions.json | decisions.selonEtats.guerre.decisions[0] | Prouesse
 - gestion_decisions.json | decisions.selonEtats.guerre.decisions[0] | Prouesse
 - gestion_decisions.json | decisions.selonEtats.guerre.decisions[1] | Martialité
@@ -1467,10 +1467,10 @@ Objectif: maximiser la lisibilité front et la stabilité des comparaisons sensi
 - gestion_decisions.json | decisions.selonEtats.guerre.decisions[2] | Augmenter levées
 - gestion_decisions.json | decisions.selonEtats.guerre.decisions[3] | Influence
 - gestion_decisions.json | decisions.selonEtats.guerre.decisions[3] | Influence
-- gestion_decisions.json | decisions.selonEtats.guerre.decisions[4] | contrôle SI <100
-- gestion_decisions.json | decisions.selonEtats.guerre.decisions[4] | contrôle SI <100
-- gestion_decisions.json | decisions.selonEtats.guerre.decisions[5] | Développement
-- gestion_decisions.json | decisions.selonEtats.guerre.decisions[5] | Développement
+- gestion_decisions.json | decisions.selonEtats.guerre.decisions[4] | Contrôle SI <100
+- gestion_decisions.json | decisions.selonEtats.guerre.decisions[4] | Contrôle SI <100
+- gestion_decisions.json | decisions.selonEtats.guerre.decisions[5] | Prospérité comtale
+- gestion_decisions.json | decisions.selonEtats.guerre.decisions[5] | Prospérité comtale
 - gestion_decisions.json | decisions.selonEtats.guerre.decisions[6] | Recruter chevalier
 - gestion_decisions.json | decisions.selonEtats.guerre.decisions[6] | Recruter chevalier
 - gestion_decisions.json | decisions.selonEtats.guerre.decisions[7] | emprisonner SI Atout "Sombres connaissances" ET (NON aventurier OU Outils du tortionnaire)
@@ -1491,10 +1491,10 @@ Objectif: maximiser la lisibilité front et la stabilité des comparaisons sensi
 - gestion_decisions.json | decisions.selonEtats.perteTerresRevoquer.decisions[0] | accorder titre VASSAL A REVOQUER-S
 - gestion_decisions.json | decisions.selonEtats.perteTerresRevoquer.decisions[1] | Prestige
 - gestion_decisions.json | decisions.selonEtats.perteTerresRevoquer.decisions[1] | Prestige
-- gestion_decisions.json | decisions.selonEtats.perteTerresRevoquer.decisions[10] | contrôle SI <100
-- gestion_decisions.json | decisions.selonEtats.perteTerresRevoquer.decisions[10] | contrôle SI <100
-- gestion_decisions.json | decisions.selonEtats.perteTerresRevoquer.decisions[11] | Développement
-- gestion_decisions.json | decisions.selonEtats.perteTerresRevoquer.decisions[11] | Développement
+- gestion_decisions.json | decisions.selonEtats.perteTerresRevoquer.decisions[10] | Contrôle SI <100
+- gestion_decisions.json | decisions.selonEtats.perteTerresRevoquer.decisions[10] | Contrôle SI <100
+- gestion_decisions.json | decisions.selonEtats.perteTerresRevoquer.decisions[11] | Prospérité comtale
+- gestion_decisions.json | decisions.selonEtats.perteTerresRevoquer.decisions[11] | Prospérité comtale
 - gestion_decisions.json | decisions.selonEtats.perteTerresRevoquer.decisions[12] | Intendance
 - gestion_decisions.json | decisions.selonEtats.perteTerresRevoquer.decisions[12] | Intendance
 - gestion_decisions.json | decisions.selonEtats.perteTerresRevoquer.decisions[13] | emprisonner
@@ -1545,8 +1545,8 @@ Objectif: maximiser la lisibilité front et la stabilité des comparaisons sensi
 - gestion_decisions.json | decisions.selonEtats.prison.decisions[6] | augmenter levées
 - gestion_decisions.json | decisions.selonEtats.prison.decisions[7] | Contrôle SI <100
 - gestion_decisions.json | decisions.selonEtats.prison.decisions[7] | Contrôle SI <100
-- gestion_decisions.json | decisions.selonEtats.prison.decisions[8] | Développement
-- gestion_decisions.json | decisions.selonEtats.prison.decisions[8] | Développement
+- gestion_decisions.json | decisions.selonEtats.prison.decisions[8] | Prospérité comtale
+- gestion_decisions.json | decisions.selonEtats.prison.decisions[8] | Prospérité comtale
 - gestion_decisions.json | decisions.selonEtats.prison.decisions[9] | Recruter SI chevalier possible
 - gestion_decisions.json | decisions.selonEtats.prison.decisions[9] | Recruter SI chevalier possible
 - gestion_decisions.json | decisions.selonEtats.proclame.decisions[0] | Recruter chevalier SI prouesse>=8
@@ -1561,10 +1561,10 @@ Objectif: maximiser la lisibilité front et la stabilité des comparaisons sensi
 - gestion_decisions.json | decisions.selonEtats.rancon.decisions[0] | Or
 - gestion_decisions.json | decisions.selonEtats.rancon.decisions[1] | hameçon OU secret SI Atout "Obligations en or"
 - gestion_decisions.json | decisions.selonEtats.rancon.decisions[1] | hameçon OU secret SI Atout "Obligations en or"
-- gestion_decisions.json | decisions.selonEtats.rancon.decisions[2] | contrôle SI <100
-- gestion_decisions.json | decisions.selonEtats.rancon.decisions[2] | contrôle SI <100
-- gestion_decisions.json | decisions.selonEtats.rancon.decisions[3] | Développement
-- gestion_decisions.json | decisions.selonEtats.rancon.decisions[3] | Développement
+- gestion_decisions.json | decisions.selonEtats.rancon.decisions[2] | Contrôle SI <100
+- gestion_decisions.json | decisions.selonEtats.rancon.decisions[2] | Contrôle SI <100
+- gestion_decisions.json | decisions.selonEtats.rancon.decisions[3] | Prospérité comtale
+- gestion_decisions.json | decisions.selonEtats.rancon.decisions[3] | Prospérité comtale
 - gestion_decisions.json | decisions.selonEtats.rancon.decisions[4] | Intendance
 - gestion_decisions.json | decisions.selonEtats.rancon.decisions[4] | Intendance
 - gestion_decisions.json | decisions.selonEtats.rancon.decisions[5] | emprisonner
@@ -1601,10 +1601,10 @@ Objectif: maximiser la lisibilité front et la stabilité des comparaisons sensi
 - gestion_decisions.json | decisions.selonEtats.revenu.decisions[1] | Trésor
 - gestion_decisions.json | decisions.selonEtats.revenu.decisions[2] | hameçon OU secret SI Atout "Obligations en or"
 - gestion_decisions.json | decisions.selonEtats.revenu.decisions[2] | hameçon OU secret SI Atout "Obligations en or"
-- gestion_decisions.json | decisions.selonEtats.revenu.decisions[3] | contrôle SI <100
-- gestion_decisions.json | decisions.selonEtats.revenu.decisions[3] | contrôle SI <100
-- gestion_decisions.json | decisions.selonEtats.revenu.decisions[4] | Développement
-- gestion_decisions.json | decisions.selonEtats.revenu.decisions[4] | Développement
+- gestion_decisions.json | decisions.selonEtats.revenu.decisions[3] | Contrôle SI <100
+- gestion_decisions.json | decisions.selonEtats.revenu.decisions[3] | Contrôle SI <100
+- gestion_decisions.json | decisions.selonEtats.revenu.decisions[4] | Prospérité comtale
+- gestion_decisions.json | decisions.selonEtats.revenu.decisions[4] | Prospérité comtale
 - gestion_decisions.json | decisions.selonEtats.revenu.decisions[5] | Intendance
 - gestion_decisions.json | decisions.selonEtats.revenu.decisions[5] | Intendance
 - gestion_decisions.json | decisions.selonEtats.revenu.decisions[6] | emprisonner
@@ -1663,8 +1663,8 @@ Objectif: maximiser la lisibilité front et la stabilité des comparaisons sensi
 - gestion_decisions.json | decisions.selonEtats.siRien.decisions[31] | Intendance
 - gestion_decisions.json | decisions.selonEtats.siRien.decisions[32] | Contrôle SI <100
 - gestion_decisions.json | decisions.selonEtats.siRien.decisions[32] | Contrôle SI <100
-- gestion_decisions.json | decisions.selonEtats.siRien.decisions[33] | Développement
-- gestion_decisions.json | decisions.selonEtats.siRien.decisions[33] | Développement
+- gestion_decisions.json | decisions.selonEtats.siRien.decisions[33] | Prospérité comtale
+- gestion_decisions.json | decisions.selonEtats.siRien.decisions[33] | Prospérité comtale
 - gestion_decisions.json | decisions.selonEtats.siRien.decisions[34] | Emprisonner
 - gestion_decisions.json | decisions.selonEtats.siRien.decisions[34] | Emprisonner
 - gestion_decisions.json | decisions.selonEtats.siRien.decisions[35] |  
@@ -2076,29 +2076,29 @@ Objectif: maximiser la lisibilité front et la stabilité des comparaisons sensi
 - militaire_conseillers.json | espion.selonEtats.vassalSOppose.decisions[0] | Chercher des secrets VASSAL OPPOSANT-S
 - militaire_conseillers.json | intendant.selonEtats.agent.decisions[0] | Promouvoir l'acceptation culturelle SI Opinion améliorée vassal direct ou courtisan ou invité CIBLE-S
 - militaire_conseillers.json | intendant.selonEtats.agent.decisions[1] | Convaincre le territoire de jure SI Gain de prestige
-- militaire_conseillers.json | intendant.selonEtats.agent.decisions[2] | Collecter les impôts
+- militaire_conseillers.json | intendant.selonEtats.agent.decisions[2] | Gérer les possessions
 - militaire_conseillers.json | intendant.selonEtats.aInfluencer.decisions[0] | Promouvoir l'acceptation culturelle SI Opinion améliorée ALLIE POTENTIEL-S
-- militaire_conseillers.json | intendant.selonEtats.controle.decisions[0] | Augmenter le développement comtal SI Contrôle accru
+- militaire_conseillers.json | intendant.selonEtats.controle.decisions[0] | Augmenter la prospérité comtale SI Contrôle accru
 - militaire_conseillers.json | intendant.selonEtats.cultInnov.decisions[0] | Promouvoir la culture SI NON Chef culturel
-- militaire_conseillers.json | intendant.selonEtats.declarationGuerre.decisions[0] | Augmenter le développement comtal
+- militaire_conseillers.json | intendant.selonEtats.declarationGuerre.decisions[0] | Augmenter la prospérité comtale
 - militaire_conseillers.json | intendant.selonEtats.denoncer.decisions[0] | Convaincre le territoire de jure SI Gain de prestige
 - militaire_conseillers.json | intendant.selonEtats.factionFoi.decisions[0] | Promouvoir la culture LUI SI Augmentation de l'opinion comtale
 - militaire_conseillers.json | intendant.selonEtats.factionPop.decisions[0] | Promouvoir la culture COMTE SI Augmentation de l'opinion comtale
 - militaire_conseillers.json | intendant.selonEtats.factionPop.decisions[1] | Promouvoir l'acceptation culturelle COMTE SI Opinion améliorée
-- militaire_conseillers.json | intendant.selonEtats.guerre.decisions[0] | Augmenter le développement comtal
+- militaire_conseillers.json | intendant.selonEtats.guerre.decisions[0] | Augmenter la prospérité comtale
 - militaire_conseillers.json | intendant.selonEtats.perteTerresRevoquer.decisions[0] | Convaincre le territoire de jure SI Gain de prestige
 - militaire_conseillers.json | intendant.selonEtats.perteTerresRevoquer.decisions[1] | Promouvoir l'acceptation culturelle VASSAL A REVOQUER-S SI Opinion améliorée
-- militaire_conseillers.json | intendant.selonEtats.perteTerresRevoquer.decisions[2] | Collecter les impôts
+- militaire_conseillers.json | intendant.selonEtats.perteTerresRevoquer.decisions[2] | Gérer les possessions
 - militaire_conseillers.json | intendant.selonEtats.prestige.decisions[0] | Convaincre le territoire de jure SI Gain de prestige
 - militaire_conseillers.json | intendant.selonEtats.prison.decisions[0] | Convaincre le territoire de jure SI Gain de prestige
 - militaire_conseillers.json | intendant.selonEtats.prison.decisions[1] | Promouvoir l'acceptation culturelle SI Opinion améliorée
-- militaire_conseillers.json | intendant.selonEtats.prison.decisions[2] | Augmenter le développement comtal
-- militaire_conseillers.json | intendant.selonEtats.rancon.decisions[0] | Collecter les impôts
-- militaire_conseillers.json | intendant.selonEtats.revenu.decisions[0] | Collecter les impôts
+- militaire_conseillers.json | intendant.selonEtats.prison.decisions[2] | Augmenter la prospérité comtale
+- militaire_conseillers.json | intendant.selonEtats.rancon.decisions[0] | Gérer les possessions
+- militaire_conseillers.json | intendant.selonEtats.revenu.decisions[0] | Gérer les possessions
 - militaire_conseillers.json | intendant.selonEtats.vassal.decisions[0] | Promouvoir l'acceptation culturelle SI Opinion améliorée VASSAL PUISSANT
 - militaire_conseillers.json | intendant.selonEtats.vassalAInfluencer.decisions[0] | Promouvoir l'acceptation culturelle SI Opinion améliorée FACTIEUX
 - militaire_conseillers.json | intendant.selonEtats.vassalSOppose.decisions[0] | Promouvoir l'acceptation culturelle SI Opinion améliorée FACTIEUX
-- militaire_conseillers.json | intendant.selonEtats.vassalSOppose.decisions[1] | Collecter les impôts
+- militaire_conseillers.json | intendant.selonEtats.vassalSOppose.decisions[1] | Gérer les possessions
 - militaire_conseillers.json | intentionPillage.selonEtats.agent.decisions[0] | Saccager
 - militaire_conseillers.json | intentionPillage.selonEtats.agent.decisions[1] | Capturer SI Atout "Sombres connaissances"
 - militaire_conseillers.json | intentionPillage.selonEtats.agent.decisions[2] | S'aventurer
@@ -2233,30 +2233,30 @@ Objectif: maximiser la lisibilité front et la stabilité des comparaisons sensi
 - militaire_conseillers.json | militaireAuto.selonEtats.proclame.decisions[0] | Manuel
 - militaire_conseillers.json | militaireAuto.selonEtats.recruterChevalier.decisions[0] | Manuel
 - militaire_conseillers.json | militaireAuto.selonEtats.vassalAInfluencer.decisions[0] | Automatisé
-- militaire_conseillers.json | religieux.selonEtats.agent.decisions[0] | Convertir le comté SI Augmentation du développement comtal
+- militaire_conseillers.json | religieux.selonEtats.agent.decisions[0] | Convertir le comté SI Augmentation de la prospérité comtale
 - militaire_conseillers.json | religieux.selonEtats.agent.decisions[1] | Améliorer les relations religieuses
 - militaire_conseillers.json | religieux.selonEtats.aInfluencer.decisions[0] | Améliorer les relations religieuses SI Augmentation de l'opinion vassale ALLIE POTENTIEL-S
 - militaire_conseillers.json | religieux.selonEtats.declarationGuerre.decisions[0] | Convertir le comté SI Augmentation des levées comtales
-- militaire_conseillers.json | religieux.selonEtats.declarationGuerre.decisions[1] | Convertir le comté SI Augmentation du développement comtal
+- militaire_conseillers.json | religieux.selonEtats.declarationGuerre.decisions[1] | Convertir le comté SI Augmentation de la prospérité comtale
 - militaire_conseillers.json | religieux.selonEtats.enfant.decisions[0] | Améliorer les relations religieuses SI divorce
 - militaire_conseillers.json | religieux.selonEtats.factionFoi.decisions[0] | Convertir le comté
 - militaire_conseillers.json | religieux.selonEtats.factionPop.decisions[0] | Convertir le comté LUI SI Augmentation de l'opinion comtale
 - militaire_conseillers.json | religieux.selonEtats.guerre.decisions[0] | Convertir le comté SI Augmentation des levées comtales
-- militaire_conseillers.json | religieux.selonEtats.guerre.decisions[1] | Convertir le comté SI Augmentation du développement comtal
+- militaire_conseillers.json | religieux.selonEtats.guerre.decisions[1] | Convertir le comté SI Augmentation de la prospérité comtale
 - militaire_conseillers.json | religieux.selonEtats.perteTerresRevoquer.decisions[0] | Améliorer les relations religieuses SI Augmentation de l'opinion vassale
-- militaire_conseillers.json | religieux.selonEtats.perteTerresRevoquer.decisions[1] | Convertir le comté SI Augmentation du développement comtal
+- militaire_conseillers.json | religieux.selonEtats.perteTerresRevoquer.decisions[1] | Convertir le comté SI Augmentation de la prospérité comtale
 - militaire_conseillers.json | religieux.selonEtats.piete.decisions[0] | Améliorer les relations religieuses
 - militaire_conseillers.json | religieux.selonEtats.prison.decisions[0] | Améliorer les relations religieuses SI Augmentation de l'opinion vassale PRISONNIER-S
 - militaire_conseillers.json | religieux.selonEtats.prison.decisions[1] | Convertir le comté SI Augmentation des levées comtales
-- militaire_conseillers.json | religieux.selonEtats.prison.decisions[2] | Convertir le comté SI Augmentation du développement comtal
-- militaire_conseillers.json | religieux.selonEtats.rancon.decisions[0] | Convertir le comté SI Augmentation du développement comtal
+- militaire_conseillers.json | religieux.selonEtats.prison.decisions[2] | Convertir le comté SI Augmentation de la prospérité comtale
+- militaire_conseillers.json | religieux.selonEtats.rancon.decisions[0] | Convertir le comté SI Augmentation de la prospérité comtale
 - militaire_conseillers.json | religieux.selonEtats.religieuxAInfluencer.decisions[0] | Améliorer les relations religieuses
-- militaire_conseillers.json | religieux.selonEtats.revenu.decisions[0] | Convertir le comté SI Augmentation du développement comtal
+- militaire_conseillers.json | religieux.selonEtats.revenu.decisions[0] | Convertir le comté SI Augmentation de la prospérité comtale
 - militaire_conseillers.json | religieux.selonEtats.vassal.decisions[0] | Améliorer les relations religieuses SI Augmentation de l'opinion vassale
-- militaire_conseillers.json | religieux.selonEtats.vassal.decisions[1] | Convertir le comté SI Augmentation du développement comtal
+- militaire_conseillers.json | religieux.selonEtats.vassal.decisions[1] | Convertir le comté SI Augmentation de la prospérité comtale
 - militaire_conseillers.json | religieux.selonEtats.vassalAInfluencer.decisions[0] | Améliorer les relations religieuses SI Augmentation de l'opinion vassale
 - militaire_conseillers.json | religieux.selonEtats.vassalSOppose.decisions[0] | Améliorer les relations religieuses SI Augmentation de l'opinion vassale
-- militaire_conseillers.json | religieux.selonEtats.vassalSOppose.decisions[1] | Convertir le comté SI Augmentation du développement comtal
+- militaire_conseillers.json | religieux.selonEtats.vassalSOppose.decisions[1] | Convertir le comté SI Augmentation de la prospérité comtale
 - postes_cour.json | epidemies.selonEtats.agent.decisions[0] | Faire de la recherche avancée
 - postes_cour.json | epidemies.selonEtats.agent.decisions[1] | aucune fonction
 - postes_cour.json | epidemies.selonEtats.aInfluencer.decisions[0] | Faire de la recherche avancée

@@ -5992,7 +5992,7 @@
     {
         "File":  "gestion_decisions.json",
         "Path":  "decisions.defaut[15]",
-        "Value":  "DÃ©veloppement"
+        "Value":  "ProspÃ©ritÃ© comtale"
     },
     {
         "File":  "gestion_decisions.json",
@@ -6252,22 +6252,22 @@
     {
         "File":  "gestion_decisions.json",
         "Path":  "decisions.selonEtats.agent.decisions[8]",
-        "Value":  "contrÃ´le SI \u003c100"
+        "Value":  "ContrÃ´le SI \u003c100"
     },
     {
         "File":  "gestion_decisions.json",
         "Path":  "decisions.selonEtats.agent.decisions[8]",
-        "Value":  "contrÃ´le SI \u003c100"
+        "Value":  "ContrÃ´le SI \u003c100"
     },
     {
         "File":  "gestion_decisions.json",
         "Path":  "decisions.selonEtats.agent.decisions[9]",
-        "Value":  "DÃ©veloppement"
+        "Value":  "ProspÃ©ritÃ© comtale"
     },
     {
         "File":  "gestion_decisions.json",
         "Path":  "decisions.selonEtats.agent.decisions[9]",
-        "Value":  "DÃ©veloppement"
+        "Value":  "ProspÃ©ritÃ© comtale"
     },
     {
         "File":  "gestion_decisions.json",
@@ -6422,12 +6422,12 @@
     {
         "File":  "gestion_decisions.json",
         "Path":  "decisions.selonEtats.controle.decisions[0]",
-        "Value":  "contrÃ´le"
+        "Value":  "ContrÃ´le SI \u003c100"
     },
     {
         "File":  "gestion_decisions.json",
         "Path":  "decisions.selonEtats.controle.decisions[0]",
-        "Value":  "contrÃ´le"
+        "Value":  "ContrÃ´le SI \u003c100"
     },
     {
         "File":  "gestion_decisions.json",
@@ -6512,22 +6512,22 @@
     {
         "File":  "gestion_decisions.json",
         "Path":  "decisions.selonEtats.declarationGuerre.decisions[3]",
-        "Value":  "contrÃ´le SI \u003c100"
+        "Value":  "ContrÃ´le SI \u003c100"
     },
     {
         "File":  "gestion_decisions.json",
         "Path":  "decisions.selonEtats.declarationGuerre.decisions[3]",
-        "Value":  "contrÃ´le SI \u003c100"
+        "Value":  "ContrÃ´le SI \u003c100"
     },
     {
         "File":  "gestion_decisions.json",
         "Path":  "decisions.selonEtats.declarationGuerre.decisions[4]",
-        "Value":  "DÃ©veloppement"
+        "Value":  "ProspÃ©ritÃ© comtale"
     },
     {
         "File":  "gestion_decisions.json",
         "Path":  "decisions.selonEtats.declarationGuerre.decisions[4]",
-        "Value":  "DÃ©veloppement"
+        "Value":  "ProspÃ©ritÃ© comtale"
     },
     {
         "File":  "gestion_decisions.json",
@@ -7062,12 +7062,12 @@
     {
         "File":  "gestion_decisions.json",
         "Path":  "decisions.selonEtats.factionPop.decisions[0]",
-        "Value":  "Opinion comtale COMTE"
+        "Value":  "Opinion populaire COMTE"
     },
     {
         "File":  "gestion_decisions.json",
         "Path":  "decisions.selonEtats.factionPop.decisions[0]",
-        "Value":  "Opinion comtale COMTE"
+        "Value":  "Opinion populaire COMTE"
     },
     {
         "File":  "gestion_decisions.json",
@@ -7132,22 +7132,22 @@
     {
         "File":  "gestion_decisions.json",
         "Path":  "decisions.selonEtats.guerre.decisions[4]",
-        "Value":  "contrÃ´le SI \u003c100"
+        "Value":  "ContrÃ´le SI \u003c100"
     },
     {
         "File":  "gestion_decisions.json",
         "Path":  "decisions.selonEtats.guerre.decisions[4]",
-        "Value":  "contrÃ´le SI \u003c100"
+        "Value":  "ContrÃ´le SI \u003c100"
     },
     {
         "File":  "gestion_decisions.json",
         "Path":  "decisions.selonEtats.guerre.decisions[5]",
-        "Value":  "DÃ©veloppement"
+        "Value":  "ProspÃ©ritÃ© comtale"
     },
     {
         "File":  "gestion_decisions.json",
         "Path":  "decisions.selonEtats.guerre.decisions[5]",
-        "Value":  "DÃ©veloppement"
+        "Value":  "ProspÃ©ritÃ© comtale"
     },
     {
         "File":  "gestion_decisions.json",
@@ -7252,22 +7252,22 @@
     {
         "File":  "gestion_decisions.json",
         "Path":  "decisions.selonEtats.perteTerresRevoquer.decisions[10]",
-        "Value":  "contrÃ´le SI \u003c100"
+        "Value":  "ContrÃ´le SI \u003c100"
     },
     {
         "File":  "gestion_decisions.json",
         "Path":  "decisions.selonEtats.perteTerresRevoquer.decisions[10]",
-        "Value":  "contrÃ´le SI \u003c100"
+        "Value":  "ContrÃ´le SI \u003c100"
     },
     {
         "File":  "gestion_decisions.json",
         "Path":  "decisions.selonEtats.perteTerresRevoquer.decisions[11]",
-        "Value":  "DÃ©veloppement"
+        "Value":  "ProspÃ©ritÃ© comtale"
     },
     {
         "File":  "gestion_decisions.json",
         "Path":  "decisions.selonEtats.perteTerresRevoquer.decisions[11]",
-        "Value":  "DÃ©veloppement"
+        "Value":  "ProspÃ©ritÃ© comtale"
     },
     {
         "File":  "gestion_decisions.json",
@@ -7522,12 +7522,12 @@
     {
         "File":  "gestion_decisions.json",
         "Path":  "decisions.selonEtats.prison.decisions[8]",
-        "Value":  "DÃ©veloppement"
+        "Value":  "ProspÃ©ritÃ© comtale"
     },
     {
         "File":  "gestion_decisions.json",
         "Path":  "decisions.selonEtats.prison.decisions[8]",
-        "Value":  "DÃ©veloppement"
+        "Value":  "ProspÃ©ritÃ© comtale"
     },
     {
         "File":  "gestion_decisions.json",
@@ -7602,22 +7602,22 @@
     {
         "File":  "gestion_decisions.json",
         "Path":  "decisions.selonEtats.rancon.decisions[2]",
-        "Value":  "contrÃ´le SI \u003c100"
+        "Value":  "ContrÃ´le SI \u003c100"
     },
     {
         "File":  "gestion_decisions.json",
         "Path":  "decisions.selonEtats.rancon.decisions[2]",
-        "Value":  "contrÃ´le SI \u003c100"
+        "Value":  "ContrÃ´le SI \u003c100"
     },
     {
         "File":  "gestion_decisions.json",
         "Path":  "decisions.selonEtats.rancon.decisions[3]",
-        "Value":  "DÃ©veloppement"
+        "Value":  "ProspÃ©ritÃ© comtale"
     },
     {
         "File":  "gestion_decisions.json",
         "Path":  "decisions.selonEtats.rancon.decisions[3]",
-        "Value":  "DÃ©veloppement"
+        "Value":  "ProspÃ©ritÃ© comtale"
     },
     {
         "File":  "gestion_decisions.json",
@@ -7802,22 +7802,22 @@
     {
         "File":  "gestion_decisions.json",
         "Path":  "decisions.selonEtats.revenu.decisions[3]",
-        "Value":  "contrÃ´le SI \u003c100"
+        "Value":  "ContrÃ´le SI \u003c100"
     },
     {
         "File":  "gestion_decisions.json",
         "Path":  "decisions.selonEtats.revenu.decisions[3]",
-        "Value":  "contrÃ´le SI \u003c100"
+        "Value":  "ContrÃ´le SI \u003c100"
     },
     {
         "File":  "gestion_decisions.json",
         "Path":  "decisions.selonEtats.revenu.decisions[4]",
-        "Value":  "DÃ©veloppement"
+        "Value":  "ProspÃ©ritÃ© comtale"
     },
     {
         "File":  "gestion_decisions.json",
         "Path":  "decisions.selonEtats.revenu.decisions[4]",
-        "Value":  "DÃ©veloppement"
+        "Value":  "ProspÃ©ritÃ© comtale"
     },
     {
         "File":  "gestion_decisions.json",
@@ -8112,12 +8112,12 @@
     {
         "File":  "gestion_decisions.json",
         "Path":  "decisions.selonEtats.siRien.decisions[33]",
-        "Value":  "DÃ©veloppement"
+        "Value":  "ProspÃ©ritÃ© comtale"
     },
     {
         "File":  "gestion_decisions.json",
         "Path":  "decisions.selonEtats.siRien.decisions[33]",
-        "Value":  "DÃ©veloppement"
+        "Value":  "ProspÃ©ritÃ© comtale"
     },
     {
         "File":  "gestion_decisions.json",
@@ -10177,7 +10177,7 @@
     {
         "File":  "militaire_conseillers.json",
         "Path":  "intendant.selonEtats.agent.decisions[2]",
-        "Value":  "Collecter les impÃ´ts"
+        "Value":  "GÃ©rer les possessions"
     },
     {
         "File":  "militaire_conseillers.json",
@@ -10187,7 +10187,7 @@
     {
         "File":  "militaire_conseillers.json",
         "Path":  "intendant.selonEtats.controle.decisions[0]",
-        "Value":  "Augmenter le dÃ©veloppement comtal SI ContrÃ´le accru"
+        "Value":  "Augmenter la prospÃ©ritÃ© comtale SI ContrÃ´le accru"
     },
     {
         "File":  "militaire_conseillers.json",
@@ -10197,7 +10197,7 @@
     {
         "File":  "militaire_conseillers.json",
         "Path":  "intendant.selonEtats.declarationGuerre.decisions[0]",
-        "Value":  "Augmenter le dÃ©veloppement comtal"
+        "Value":  "Augmenter la prospÃ©ritÃ© comtale"
     },
     {
         "File":  "militaire_conseillers.json",
@@ -10222,7 +10222,7 @@
     {
         "File":  "militaire_conseillers.json",
         "Path":  "intendant.selonEtats.guerre.decisions[0]",
-        "Value":  "Augmenter le dÃ©veloppement comtal"
+        "Value":  "Augmenter la prospÃ©ritÃ© comtale"
     },
     {
         "File":  "militaire_conseillers.json",
@@ -10237,7 +10237,7 @@
     {
         "File":  "militaire_conseillers.json",
         "Path":  "intendant.selonEtats.perteTerresRevoquer.decisions[2]",
-        "Value":  "Collecter les impÃ´ts"
+        "Value":  "GÃ©rer les possessions"
     },
     {
         "File":  "militaire_conseillers.json",
@@ -10257,17 +10257,17 @@
     {
         "File":  "militaire_conseillers.json",
         "Path":  "intendant.selonEtats.prison.decisions[2]",
-        "Value":  "Augmenter le dÃ©veloppement comtal"
+        "Value":  "Augmenter la prospÃ©ritÃ© comtale"
     },
     {
         "File":  "militaire_conseillers.json",
         "Path":  "intendant.selonEtats.rancon.decisions[0]",
-        "Value":  "Collecter les impÃ´ts"
+        "Value":  "GÃ©rer les possessions"
     },
     {
         "File":  "militaire_conseillers.json",
         "Path":  "intendant.selonEtats.revenu.decisions[0]",
-        "Value":  "Collecter les impÃ´ts"
+        "Value":  "GÃ©rer les possessions"
     },
     {
         "File":  "militaire_conseillers.json",
@@ -10287,7 +10287,7 @@
     {
         "File":  "militaire_conseillers.json",
         "Path":  "intendant.selonEtats.vassalSOppose.decisions[1]",
-        "Value":  "Collecter les impÃ´ts"
+        "Value":  "GÃ©rer les possessions"
     },
     {
         "File":  "militaire_conseillers.json",
@@ -10962,7 +10962,7 @@
     {
         "File":  "militaire_conseillers.json",
         "Path":  "religieux.selonEtats.agent.decisions[0]",
-        "Value":  "Convertir le comtÃ© SI Augmentation du dÃ©veloppement comtal"
+        "Value":  "Convertir le comtÃ© SI Augmentation de la prospÃ©ritÃ© comtale"
     },
     {
         "File":  "militaire_conseillers.json",
@@ -10982,7 +10982,7 @@
     {
         "File":  "militaire_conseillers.json",
         "Path":  "religieux.selonEtats.declarationGuerre.decisions[1]",
-        "Value":  "Convertir le comtÃ© SI Augmentation du dÃ©veloppement comtal"
+        "Value":  "Convertir le comtÃ© SI Augmentation de la prospÃ©ritÃ© comtale"
     },
     {
         "File":  "militaire_conseillers.json",
@@ -11007,7 +11007,7 @@
     {
         "File":  "militaire_conseillers.json",
         "Path":  "religieux.selonEtats.guerre.decisions[1]",
-        "Value":  "Convertir le comtÃ© SI Augmentation du dÃ©veloppement comtal"
+        "Value":  "Convertir le comtÃ© SI Augmentation de la prospÃ©ritÃ© comtale"
     },
     {
         "File":  "militaire_conseillers.json",
@@ -11017,7 +11017,7 @@
     {
         "File":  "militaire_conseillers.json",
         "Path":  "religieux.selonEtats.perteTerresRevoquer.decisions[1]",
-        "Value":  "Convertir le comtÃ© SI Augmentation du dÃ©veloppement comtal"
+        "Value":  "Convertir le comtÃ© SI Augmentation de la prospÃ©ritÃ© comtale"
     },
     {
         "File":  "militaire_conseillers.json",
@@ -11037,12 +11037,12 @@
     {
         "File":  "militaire_conseillers.json",
         "Path":  "religieux.selonEtats.prison.decisions[2]",
-        "Value":  "Convertir le comtÃ© SI Augmentation du dÃ©veloppement comtal"
+        "Value":  "Convertir le comtÃ© SI Augmentation de la prospÃ©ritÃ© comtale"
     },
     {
         "File":  "militaire_conseillers.json",
         "Path":  "religieux.selonEtats.rancon.decisions[0]",
-        "Value":  "Convertir le comtÃ© SI Augmentation du dÃ©veloppement comtal"
+        "Value":  "Convertir le comtÃ© SI Augmentation de la prospÃ©ritÃ© comtale"
     },
     {
         "File":  "militaire_conseillers.json",
@@ -11052,7 +11052,7 @@
     {
         "File":  "militaire_conseillers.json",
         "Path":  "religieux.selonEtats.revenu.decisions[0]",
-        "Value":  "Convertir le comtÃ© SI Augmentation du dÃ©veloppement comtal"
+        "Value":  "Convertir le comtÃ© SI Augmentation de la prospÃ©ritÃ© comtale"
     },
     {
         "File":  "militaire_conseillers.json",
@@ -11062,7 +11062,7 @@
     {
         "File":  "militaire_conseillers.json",
         "Path":  "religieux.selonEtats.vassal.decisions[1]",
-        "Value":  "Convertir le comtÃ© SI Augmentation du dÃ©veloppement comtal"
+        "Value":  "Convertir le comtÃ© SI Augmentation de la prospÃ©ritÃ© comtale"
     },
     {
         "File":  "militaire_conseillers.json",
@@ -11077,7 +11077,7 @@
     {
         "File":  "militaire_conseillers.json",
         "Path":  "religieux.selonEtats.vassalSOppose.decisions[1]",
-        "Value":  "Convertir le comtÃ© SI Augmentation du dÃ©veloppement comtal"
+        "Value":  "Convertir le comtÃ© SI Augmentation de la prospÃ©ritÃ© comtale"
     },
     {
         "File":  "postes_cour.json",

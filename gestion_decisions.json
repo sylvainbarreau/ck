@@ -8,7 +8,7 @@
         "initialStack": ["stress éviter niveau+", "\n"],
         "siRien": null,
         "defaut": ["Points d'expérience", "Renommée", "Légitimation", "Légende", "Artefact", "Descendre Niveau 0 Stress", "Obtenir Mécène", 
-            "Activité/Contrat", "Redoutabilité", "Emprisonner", "Empêcher Factieux Vassal", "Eviter rivalité/rancune", "Hameçon", "Secret", "Recruter", "Développement", "Piété", "Prestige", "Or", "Trésor", "Fertilité comtale SI Nomade", "Troupeau", "Influence", "Epanouissement spirituel", "Mérite",
+            "Activité/Contrat", "Redoutabilité", "Emprisonner", "Empêcher Factieux", "Eviter rivalité/rancune", "Hameçon", "Secret", "Recruter", "Prospérité comtale", "Piété", "Prestige", "Or", "Trésor", "Fertilité comtale SI Nomade", "Troupeau", "Influence", "Epanouissement spirituel", "Mérite",
             "Diminuer Stress", "Provisions"],
         "selonEtats": {
             "siRien": {
@@ -40,7 +40,7 @@
                     "secret SI Atout \"Obligations en or\"",
                     "Intendance",
                     "Contrôle SI <100",
-                    "Développement",
+                    "Prospérité comtale",
                     "Emprisonner", "\n",
                     "langue DIRIGEANT A QUI ACHETER TERRE",
                     "Erudition SI aventurier",
@@ -56,7 +56,7 @@
             },
             "controle": {
                 "decisions": [
-                    "contrôle",
+                    "Contrôle SI <100",
                     "Martialité", "\n"
                 ],
                 "arret": false
@@ -66,8 +66,8 @@
                     "Martialité",
                     "Augmenter levées",
                     "Influence",
-                    "contrôle SI <100",
-                    "Développement",
+                    "Contrôle SI <100",
+                    "Prospérité comtale",
                     "Recruter chevalier",
                     "emprisonner SI chevalier possible",
                     "Prouesse",
@@ -82,8 +82,8 @@
                     "Martialité",
                     "Augmenter levées",
                     "Influence",
-                    "contrôle SI <100",
-                    "Développement",
+                    "Contrôle SI <100",
+                    "Prospérité comtale",
                     "Recruter chevalier",
                     "emprisonner SI Atout \"Sombres connaissances\" ET (NON aventurier OU Outils du tortionnaire)",
                     "emprisonner SI chevalier possible",
@@ -235,8 +235,8 @@
                 "decisions": [
                     "Or", "Trésor",
                     "hameçon OU secret SI Atout \"Obligations en or\"",
-                    "contrôle SI <100",
-                    "Développement",
+                    "Contrôle SI <100",
+                    "Prospérité comtale",
                     "Intendance",
                     "emprisonner", "\n"
                 ],
@@ -301,7 +301,7 @@
             },
             "factionPop": {
                 "decisions": [
-                    "Opinion comtale COMTE", "\n"
+                    "Opinion populaire COMTE", "\n"
                 ],
                 "arret": false
             },
@@ -322,8 +322,8 @@
                     "Influence",
                     "Or",
                     "hameçon OU secret SI Atout \"Obligations en or\"",
-                    "contrôle SI <100",
-                    "Développement",
+                    "Contrôle SI <100",
+                    "Prospérité comtale",
                     "Intendance",
                     "emprisonner",
                     "Prestige",
@@ -352,7 +352,7 @@
                     "Diplomatie",
                     "augmenter levées",
                     "Contrôle SI <100",
-                    "Développement",
+                    "Prospérité comtale",
                     "Recruter SI chevalier possible",
                     "hameçon OU secret SI chevalier possible",
                     "emprisonner SI chevalier possible", "\n"

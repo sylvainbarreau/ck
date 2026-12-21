@@ -885,7 +885,7 @@
         "options": ["Être témoin", "Offrir un soutien", "Plaider la cause du domaine", "Prétendre à des droits", "Profiter des avantages", "Perturber les loyalistes"],
         "optionsCommentaires": ["Être témoin,0 +piété,légitimité,acceptation culturelle",
         "Offrir un soutien,1 +opinion COURONNE,relation particulière COURONNE,alliance COURONNE",
-        "Plaider la cause du domaine,// +développement,contrôle,opinion populaire",
+        "Plaider la cause du domaine,// +prospérité comtale,contrôle,opinion populaire",
         "Prétendre à des droits,// +hameçon seigneur lige,contrat vassalique moi",
         "Profiter des avantages,//2 +Or,prestige,revendication",
         "Perturber les loyalistes //+faction de moi,problème"],

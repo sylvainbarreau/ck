@@ -1,7 +1,48 @@
 {
+    "marcheMoyens": {
+        "positionVue": {
+            "categories": ["Votre pays", "(Marché de...)", "Moyens"],
+            "idElement": "marcheMoyens",
+            "motLiaison": "SINON"
+        },
+        "siRien": ["Minimes"],
+        "defaut": ["Minimes"],
+        "selonEtats": {
+            "guerre": { "decisions": ["Minimes"], "arret": true },
+            "declarationGuerre": { "decisions": ["Minimes"], "arret": true },
+            "revenu": { "decisions": ["Minimes"], "arret": true },
+            "controle": { "decisions": ["Minimes"], "arret": true },
+            "assassinat": { "decisions": ["Minimes"], "arret": true },
+            "succession": { "decisions": ["Minimes"], "arret": true },
+            "religieuxAInfluencer": { "decisions": ["Minimes"], "arret": true },
+            "aInfluencer": { "decisions": ["Minimes"], "arret": true },
+            "hamecon": { "decisions": ["Minimes"], "arret": true },
+            "recruterChevalier": { "decisions": ["Minimes"], "arret": true },
+            "chevalierPartisan": { "decisions": ["Minimes"], "arret": true },
+            "proclame": { "decisions": ["Minimes"], "arret": true },
+            "stress": { "decisions": ["Minimes"], "arret": true },
+            "prestige": { "decisions": ["Minimes"], "arret": true },
+            "enfant": { "decisions": ["Minimes"], "arret": true },
+            "piete": { "decisions": ["Minimes"], "arret": true },
+            "denoncer": { "decisions": ["Minimes"], "arret": true },
+            "demande": { "decisions": ["Minimes"], "arret": true },
+            "agent": { "decisions": ["Minimes"], "arret": true },
+            "conseiller": { "decisions": ["Minimes"], "arret": true },
+            "factionPop": { "decisions": ["Minimes"], "arret": true },
+            "vassalAInfluencer": { "decisions": ["Minimes"], "arret": true },
+            "vassal": { "decisions": ["Minimes"], "arret": true },
+            "domaine": { "decisions": ["Minimes"], "arret": true },
+            "cultInnov": { "decisions": ["Minimes"], "arret": true },
+            "prison": { "decisions": ["Minimes"], "arret": true },
+            "survie": { "decisions": ["Minimes"], "arret": true },
+            "successionChaos": { "decisions": ["Minimes"], "arret": true },
+            "tributaire": { "decisions": ["Minimes"], "arret": true },
+            "troupeau": { "decisions": ["Minimes"], "arret": true }
+        }
+    },
     "campObjectif": {
         "positionVue": {
-            "categories": ["Pays", "(Objectif du camp)"],
+            "categories": ["Votre pays", "(Objectif du camp)"],
             "idElement": "campObjectif",
             "motLiaison": "SINON"
         },

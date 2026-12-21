@@ -472,7 +472,7 @@ function religieux(p, t=new Array(), o=null) {
     "Améliorer les relations religieuses"];//2
     const effets = [ 
         ["Revendication ducale"],
-        ["Augmentation du développement comtal","Augmentation des levées comtales","Augmentation de l'opinion comtale"],
+        ["Augmentation de la prospérité comtale","Augmentation des levées comtales","Augmentation de l'opinion comtale"],
         ["Augmentation de l'opinion vassale"]
        ];
     if (rien) {
@@ -546,11 +546,11 @@ function intendant(p, t=new Array(), o=null) {
     let rien=false; if (p.length === 0 && o === null) { rien=true; }
     if (o == null) o = ["Promouvoir l'acceptation culturelle", //0
     "Promouvoir la culture", //1
-    "Augmenter le développement comtal",//2
-    "Collecter les impôts",//3
+    "Augmenter la prospérité comtale",//2
+    "Gérer les possessions",//3
     "Convaincre le territoire de jure"];//4
     const effets = [ 
-        ["Augmentation de l'acceptation culturelle","Augmentation de la croissance du développement","Opinion améliorée"],
+        ["Augmentation de l'acceptation culturelle","Augmentation de la croissance de la prospérité comtale","Opinion améliorée"],
         ["Augmentation de l'opinion comtale","Augmentation des levées","Augmentation des impôts"],
         ["Imposition efficace","Contrôle accru"],
         ["Impôts supplémentaires"],
@@ -1573,7 +1573,7 @@ function decisions(p, t=new Array(), o=null) {
         eRien2.add("Or SI NON aventurier");
         eRien2.add("Hameçon OU Secret SI NON aventurier ET Atout \"Obligations en or\"");
         eRien2.add("Contrôle SI &lt;100");
-        eRien2.add("Développement");
+        eRien2.add("Prospérité comtale");
         eRien2.add("Emprisonner SI NON aventurier");
         t.push(eRien2);
         let eRienAvent=new Set().add("Prestige");
@@ -1614,7 +1614,7 @@ function decisions(p, t=new Array(), o=null) {
         e.add("éviter rivalité/rancune");
         e.add("hameçon OU secret");
         e.add("Recruter");
-        e.add("Développement");
+        e.add("Prospérité comtale");
         e.add("Piété");
         e.add("Prestige");
         e.add("Or");
@@ -1627,7 +1627,7 @@ function decisions(p, t=new Array(), o=null) {
     const pp = p[0];
     switch(pp) {
         case 'controle':
-            let e0=new Set().add("contrôle");
+            let e0=new Set().add("Contrôle SI &lt;100");
             e0.add("Martialité");
             t.push(e0);
             return decisions(p.slice(1), t, o);
@@ -1635,8 +1635,8 @@ function decisions(p, t=new Array(), o=null) {
             let e17=new Set().add("Martialité");
             e17.add("Augmenter levées");
             e17.add("Influence");
-            e17.add("contrôle SI &lt;100");
-            e17.add("Développement");
+            e17.add("Contrôle SI &lt;100");
+            e17.add("Prospérité comtale");
             e17.add("Recruter chevalier");
             e17.add("emprisonner SI chevalier possible");
             e17.add("Prouesse");
@@ -1649,8 +1649,8 @@ function decisions(p, t=new Array(), o=null) {
             e1.add("Martialité");
             e1.add("Augmenter levées");
             e1.add("Influence");
-            e1.add("contrôle SI &lt;100");
-            e1.add("Développement");
+            e1.add("Contrôle SI &lt;100");
+            e1.add("Prospérité comtale");
             e1.add("Recruter chevalier");
             e1.add("emprisonner SI Atout \"Sombres connaissances\" ET (NON aventurier OU Outils du tortionnaire)");
             e1.add("emprisonner SI chevalier possible");
@@ -1671,8 +1671,8 @@ function decisions(p, t=new Array(), o=null) {
             eFact.add("emprisonner SI Atout \"Sombres connaissances\"");
             eFact.add("Or");
             eFact.add("hameçon OU secret SI Atout \"Obligations en or\"");
-            eFact.add("contrôle SI &lt;100");
-            eFact.add("Développement");
+            eFact.add("Contrôle SI &lt;100");
+            eFact.add("Prospérité comtale");
             eFact.add("Intendance");
             eFact.add("emprisonner");
             eFact.add("Redoutabilité");
@@ -1701,8 +1701,8 @@ function decisions(p, t=new Array(), o=null) {
             e2.add("emprisonner SI Atout \"Sombres connaissances\" ET (NON aventurier OU Outils du tortionnaire)");
             e2.add("Or");
             e2.add("hameçon OU secret SI Atout \"Obligations en or\"");
-            e2.add("contrôle SI &lt;100");
-            e2.add("Développement");
+            e2.add("Contrôle SI &lt;100");
+            e2.add("Prospérité comtale");
             e2.add("Intendance");
             e2.add("emprisonner");
             t.push(e2);
@@ -1825,8 +1825,8 @@ function decisions(p, t=new Array(), o=null) {
             e8.add("secret SI emprisonnable ET Atout \"Sombres connaissances\"");
             e8.add("Or");
             e8.add("hameçon OU secret SI Atout \"Obligations en or\"");
-            e8.add("contrôle SI &lt;100");
-            e8.add("Développement");
+            e8.add("Contrôle SI &lt;100");
+            e8.add("Prospérité comtale");
             e8.add("Intendance");
             e8.add("emprisonner");
             e8.add("hameçon VASSAL A REVOQUER-S");
@@ -1835,8 +1835,8 @@ function decisions(p, t=new Array(), o=null) {
         case 'revenu':
             let e9=new Set().add("Or");
             e9.add("hameçon OU secret SI Atout \"Obligations en or\"");
-            e9.add("contrôle SI &lt;100");
-            e9.add("Développement");
+            e9.add("Contrôle SI &lt;100");
+            e9.add("Prospérité comtale");
             e9.add("Intendance");
             e9.add("emprisonner");
             t.push(e9);
@@ -1844,8 +1844,8 @@ function decisions(p, t=new Array(), o=null) {
             case 'rancon': // Or, hameçon
             let eR=new Set().add("Or");
             eR.add("hameçon OU secret SI Atout \"Obligations en or\"");
-            eR.add("contrôle SI &lt;100");
-            eR.add("Développement");
+            eR.add("Contrôle SI &lt;100");
+            eR.add("Prospérité comtale");
             eR.add("Intendance");
             eR.add("emprisonner");
             eR.add("hameçon GEOLIER");
@@ -1890,8 +1890,8 @@ function decisions(p, t=new Array(), o=null) {
             e12.add("emprisonner SI Atout \"Sombres connaissances\"");
             e12.add("Or");
             e12.add("hameçon OU secret SI Atout \"Obligations en or\"");
-            e12.add("contrôle SI &lt;100");
-            e12.add("Développement");
+            e12.add("Contrôle SI &lt;100");
+            e12.add("Prospérité comtale");
             e12.add("Intendance");
             e12.add("emprisonner");
             e12.add("Piété");
@@ -1910,7 +1910,7 @@ function decisions(p, t=new Array(), o=null) {
             t.push(e15);
             return decisions(p.slice(1), t, o);
             case 'factionPop': // Opinion populaire
-            let e152=new Set().add("Opinion comtale COMTE");
+            let e152=new Set().add("Opinion populaire COMTE");
             t.push(e152);
             return decisions(p.slice(1), t, o);
         case 'vassalSOppose':
@@ -1936,8 +1936,8 @@ function decisions(p, t=new Array(), o=null) {
             eAgent.add("emprisonner SI Atout \"Sombres connaissances\" ET (NON aventurier OU Outils du tortionnaire)");
             eAgent.add("Or");
             eAgent.add("hameçon OU secret SI Atout \"Obligations en or\"");
-            eAgent.add("contrôle SI &lt;100");
-            eAgent.add("Développement");
+            eAgent.add("Contrôle SI &lt;100");
+            eAgent.add("Prospérité comtale");
             eAgent.add("Intendance");
             eAgent.add("emprisonner");
             eAgent.add("Prestige");
@@ -1963,7 +1963,7 @@ function decisions(p, t=new Array(), o=null) {
             ePrison.add("Diplomatie");
             ePrison.add("augmenter levées");
             ePrison.add("Contrôle SI &lt;100");
-            ePrison.add("Développement");
+            ePrison.add("Prospérité comtale");
             ePrison.add("Recruter SI chevalier possible");
             ePrison.add("hameçon OU secret SI chevalier possible");
             ePrison.add("emprisonner SI chevalier possible");
@@ -4226,7 +4226,7 @@ function luxe(p, t=new Array(), o=null) {
 }
 function regence(p, t=new Array(), o=null) {
     let rien=false; if (p.length === 0 && o == null) { rien=true; }
-    if (o == null) o = ["Remplir les coffres", //0 +or,développement,levées
+    if (o == null) o = ["Remplir les coffres", //0 +or,prospérité comtale,levées
     "Gonfler les rangs", //1 +chevalier,recruter
     "Promouvoir l'autorité"];//2 +faction,opinion conseiller
     if (rien) {
@@ -5391,7 +5391,7 @@ function activCouro(p, t=new Array(), o=null) {
     let rien=false; if (p.length === 0 && o == null) { rien=true; }
     if (o == null) { o= ["Être témoin",//0 +piété,légitimité,acceptation culturelle
         "Offrir un soutien",//1 +opinion COURONNE,relation particulière COURONNE,alliance COURONNE
-        "Plaider la cause du domaine",// +développement,contrôle,opinion populaire
+        "Plaider la cause du domaine",// +prospérité comtale,contrôle,opinion populaire
         "Prétendre à des droits",// +hameçon seigneur lige,contrat vassalique moi
         "Profiter des avantages",//2 +or,prestige,revendication
         "Perturber les loyalistes"//3
@@ -5536,7 +5536,7 @@ function posteDame(p, t=new Array(), o=null) {
 function posteArchi(p, t=new Array(), o=null) {
     let rien=false; if (p.length === 0 && o == null) { rien=true; }
     if (o == null) { o= ["Fortifier les terres",//0 +garnison -or
-        "Travaux publics"//1 +développement -or
+        "Travaux publics"//1 +prospérité comtale -or
     ]; }
     if (rien) {
         // pas de cb (case terrJureSinonRevendic) : (Convaincre territoire de jure) magnificence,Intendance, Diplomatie (o) SI gouvernmt admin, (Revendication comtale) Erudition
@@ -6084,7 +6084,7 @@ function evidence(id, texte, ttLeTps=false) {
             new Set(["Or"]),
             new Set(["Or", "Piété"])));
     liOuiNon("Développer la capitale", 'dec-d-min-5', decisionOuNon(decisionsResult,
-            new Set(["Développement"]),
+            new Set(["Prospérité comtale"]),
             null));
     liOuiNon("Révoquer la fausse conversion", 'dec-d-min-6', "A DEFINIR");
     liOuiNon("Introduire une nouvelle mode à la Cour", 'dec-d-min-7', decisionOuNon(decisionsResult,

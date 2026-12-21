@@ -1,4 +1,26 @@
 {
+    "dec-d-min-seign-kampaku": {
+        "lib": "Demander audience à l'Kampaku",
+        "categorieDecision": "Character - Minor decisions - seigneur",
+        "positionVue": {
+            "categories": ["Décisions"],
+            "idListe": "dec",
+            "precedent": null
+        },
+        "effetsPositifs": [],
+        "effetsNegatifs": []
+    },
+    "dec-d-min-seign-tenno": {
+        "lib": "Demander audience au Tenno",
+        "categorieDecision": "Character - Minor decisions - seigneur",
+        "positionVue": {
+            "categories": ["Décisions"],
+            "idListe": "dec",
+            "precedent": "Demander audience à l'Kampaku"
+        },
+        "effetsPositifs": [],
+        "effetsNegatifs": []
+    },
     "dec-d-min-10": {
         "lib": "Commander un artefact",
         "categorieDecision": "Character - Minor decisions",
@@ -10,13 +32,35 @@
         "effetsPositifs": ["Artefact"],
         "effetsNegatifs": ["Or"]
     },
+    "dec-ruler-min-21": {
+        "lib": "Attirer les marchands",
+        "categorieDecision": "Ruler - Minor decisions",
+        "positionVue": {
+            "categories": ["Décisions"],
+            "idListe": "dec",
+            "precedent": "Commander un artefact"
+        },
+        "effetsPositifs": ["Or", "Empêcher Factieux"],
+        "effetsNegatifs": ["Or"]
+    },
+    "dec-ruler-min-22": {
+        "lib": "Financer un marchand",
+        "categorieDecision": "Ruler - Minor decisions",
+        "positionVue": {
+            "categories": ["Décisions"],
+            "idListe": "dec",
+            "precedent": "Attirer les marchands"
+        },
+        "effetsPositifs": ["Or"],
+        "effetsNegatifs": ["Or"]
+    },
     "dec-d-min-7": {
         "lib": "Introduire une nouvelle mode à la Cour",
         "categorieDecision": "Character - Minor decisions",
         "positionVue": {
             "categories": ["Décisions"],
             "idListe": "dec",
-            "precedent": "Commander un artefact"
+            "precedent": "Financer un marchand"
         },
         "effetsPositifs": [],
         "effetsNegatifs": ["Or", "Prestige"]
@@ -87,13 +131,24 @@
         "effetsPositifs": ["Prouesse"],
         "effetsNegatifs": ["Prestige"]
     },
+    "dec-char-min-13": {
+        "lib": "A la recherche de la Terre Pure",
+        "categorieDecision": "Character - Minor decisions",
+        "positionVue": {
+            "categories": ["Décisions"],
+            "idListe": "dec",
+            "precedent": "S'entraîner pour un tournoi"
+        },
+        "effetsPositifs": [],
+        "effetsNegatifs": ["Renommée"]
+    },
     "dec-p-tr-2": {
         "lib": "Vivre la communion mystique",
         "categorieDecision": "Character - Minor decisions - traits",
         "positionVue": {
             "categories": ["Décisions"],
             "idListe": "dec",
-            "precedent": "S'entraîner pour un tournoi"
+            "precedent": "A la recherche de la Terre Pure"
         },
         "effetsPositifs": ["Erudition", "Martialité", "Diminuer Stress"],
         "effetsNegatifs": ["Piété"]
@@ -378,9 +433,9 @@
         "positionVue":{
             "categories":["Décisions"],
             "idListe":"dec",
-            "precedent":"Commander un artefact"
+            "precedent":"Financer un marchand"
         },
-        "effetsPositifs": ["Développement"],
+        "effetsPositifs": ["Prospérité comtale"],
         "effetsNegatifs": ["Piété"]
     },
     "dec-k": {
@@ -388,9 +443,9 @@
         "positionVue":{
             "categories":["Décisions (et Contrats)","Décisions","Décisions"],
             "idListe":"dec",
-            "precedent":null
+            "precedent":"Demander audience au Tenno"
         },
-        "effetsPositifs": ["Piété", "avantage", "augmenter levées", "Or", "contrôle", "opinion comtale"],
+        "effetsPositifs": ["Piété", "avantage", "augmenter levées", "Or", "Contrôle SI <100", "Opinion populaire COMTE"],
         "effetsNegatifs": []
     },
     "dec-l": {
