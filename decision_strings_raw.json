@@ -12,7 +12,7 @@
     {
         "File":  "activites.json",
         "Path":  "activChasse.selonEtats.aInfluencer.decisions[0]",
-        "Value":  "SÃ©duire ALLIE POTENTIEL-S"
+        "Value":  "SÃ©duire CIBLE-S"
     },
     {
         "File":  "activites.json",
@@ -202,7 +202,7 @@
     {
         "File":  "activites.json",
         "Path":  "activMonum.selonEtats.aInfluencer.decisions[0]",
-        "Value":  "CuriositÃ© SI ALLIE POTENTIEL-S autre culture"
+        "Value":  "CuriositÃ© SI CIBLE-S autre culture"
     },
     {
         "File":  "activites.json",
@@ -857,7 +857,7 @@
     {
         "File":  "activites.json",
         "Path":  "chasseType.selonEtats.aInfluencer.decisions[0]",
-        "Value":  "Fauconnerie SI ALLIE POTENTIEL-S attirÃ©"
+        "Value":  "Fauconnerie SI CIBLE-S attirÃ©"
     },
     {
         "File":  "activites.json",
@@ -1087,7 +1087,7 @@
     {
         "File":  "activites.json",
         "Path":  "feteCamp.selonEtats.aInfluencer.decisions[0]",
-        "Value":  "Nouer une amitiÃ© ALLIE POTENTIEL-S"
+        "Value":  "Nouer une amitiÃ© CIBLE-S"
     },
     {
         "File":  "activites.json",
@@ -3262,7 +3262,7 @@
     {
         "File":  "activites_grandioses.json",
         "Path":  "activCouro.selonEtats.aInfluencer.decisions[0]",
-        "Value":  "ÃŠtre tÃ©moin SI ALLIE POTENTIEL-S culture diffÃ©rente"
+        "Value":  "ÃŠtre tÃ©moin SI CIBLE-S culture diffÃ©rente"
     },
     {
         "File":  "activites_grandioses.json",
@@ -3597,12 +3597,12 @@
     {
         "File":  "activites_grandioses.json",
         "Path":  "mariage.selonEtats.aInfluencer.decisions[0]",
-        "Value":  "Diplomatie ALLIE POTENTIEL-S"
+        "Value":  "Diplomatie CIBLE-S"
     },
     {
         "File":  "activites_grandioses.json",
         "Path":  "mariage.selonEtats.aInfluencer.decisions[1]",
-        "Value":  "SÃ©duire ALLIE POTENTIEL-S"
+        "Value":  "SÃ©duire CIBLE-S"
     },
     {
         "File":  "activites_grandioses.json",
@@ -4157,12 +4157,12 @@
     {
         "File":  "activites_grandioses.json",
         "Path":  "mariageNourr.selonEtats.aInfluencer.decisions[0]",
-        "Value":  "Repas gargantuesque SI ALLIE POTENTIEL-S invitÃ©"
+        "Value":  "Repas gargantuesque SI CIBLE-S invitÃ©"
     },
     {
         "File":  "activites_grandioses.json",
         "Path":  "mariageNourr.selonEtats.aInfluencer.decisions[1]",
-        "Value":  "Festin gÃ©nÃ©reux SI ALLIE POTENTIEL-S invitÃ©"
+        "Value":  "Festin gÃ©nÃ©reux SI CIBLE-S invitÃ©"
     },
     {
         "File":  "activites_grandioses.json",
@@ -5397,12 +5397,12 @@
     {
         "File":  "gestion_complots.json",
         "Path":  "compPolitique.selonEtats.aInfluencer.decisions[0]",
-        "Value":  "Famille ingrate OU Consolider la base du pouvoir ALLIE POTENTIEL-S"
+        "Value":  "Famille ingrate OU Consolider la base du pouvoir CIBLE-S"
     },
     {
         "File":  "gestion_complots.json",
         "Path":  "compPolitique.selonEtats.aInfluencer.decisions[1]",
-        "Value":  "Favoriser la lÃ©gitimitÃ© ALLIE POTENTIEL-S"
+        "Value":  "Favoriser la lÃ©gitimitÃ© CIBLE-S"
     },
     {
         "File":  "gestion_complots.json",
@@ -5602,17 +5602,17 @@
     {
         "File":  "gestion_complots.json",
         "Path":  "influence.selonEtats.aInfluencer.decisions[0]",
-        "Value":  "Influencer ALLIE POTENTIEL-S"
+        "Value":  "Influencer CIBLE-S"
     },
     {
         "File":  "gestion_complots.json",
         "Path":  "influence.selonEtats.aInfluencer.decisions[1]",
-        "Value":  "SÃ©duire ALLIE POTENTIEL-S"
+        "Value":  "SÃ©duire CIBLE-S"
     },
     {
         "File":  "gestion_complots.json",
         "Path":  "influence.selonEtats.aInfluencer.decisions[2]",
-        "Value":  "Apprendre la langue ALLIE POTENTIEL-S"
+        "Value":  "Apprendre la langue CIBLE-S"
     },
     {
         "File":  "gestion_complots.json",
@@ -6272,12 +6272,12 @@
     {
         "File":  "gestion_decisions.json",
         "Path":  "decisions.selonEtats.aInfluencer.decisions[0]",
-        "Value":  "Opinion ALLIE POTENTIEL-S"
+        "Value":  "Opinion CIBLE-S"
     },
     {
         "File":  "gestion_decisions.json",
         "Path":  "decisions.selonEtats.aInfluencer.decisions[0]",
-        "Value":  "Opinion ALLIE POTENTIEL-S"
+        "Value":  "Opinion CIBLE-S"
     },
     {
         "File":  "gestion_decisions.json",
@@ -6672,12 +6672,12 @@
     {
         "File":  "gestion_decisions.json",
         "Path":  "decisions.selonEtats.dirigeantAInfluencer.decisions[0]",
-        "Value":  "Opinion ALLIE POTENTIEL-S"
+        "Value":  "Opinion CIBLE-S"
     },
     {
         "File":  "gestion_decisions.json",
         "Path":  "decisions.selonEtats.dirigeantAInfluencer.decisions[0]",
-        "Value":  "Opinion ALLIE POTENTIEL-S"
+        "Value":  "Opinion CIBLE-S"
     },
     {
         "File":  "gestion_decisions.json",
@@ -9752,7 +9752,7 @@
     {
         "File":  "gestion_regence.json",
         "Path":  "regence.selonEtats.aInfluencer.decisions[0]",
-        "Value":  "Promouvoir l\u0027autoritÃ© SI ALLIE POTENTIEL-S conseiller"
+        "Value":  "Promouvoir l\u0027autoritÃ© SI CIBLE-S conseiller"
     },
     {
         "File":  "gestion_regence.json",
@@ -9842,7 +9842,7 @@
     {
         "File":  "militaire_conseillers.json",
         "Path":  "chancelier.selonEtats.aInfluencer.decisions[0]",
-        "Value":  "Accorder une faveur royale SI Augmentation de l\u0027opinion vassale ALLIE POTENTIEL-S"
+        "Value":  "Accorder une faveur royale SI Augmentation de l\u0027opinion vassale CIBLE-S"
     },
     {
         "File":  "militaire_conseillers.json",
@@ -10182,7 +10182,7 @@
     {
         "File":  "militaire_conseillers.json",
         "Path":  "intendant.selonEtats.aInfluencer.decisions[0]",
-        "Value":  "Promouvoir l\u0027acceptation culturelle SI Opinion amÃ©liorÃ©e ALLIE POTENTIEL-S"
+        "Value":  "Promouvoir l\u0027acceptation culturelle SI Opinion amÃ©liorÃ©e CIBLE-S"
     },
     {
         "File":  "militaire_conseillers.json",
@@ -10617,12 +10617,12 @@
     {
         "File":  "militaire_conseillers.json",
         "Path":  "kouroultai.selonEtats.aInfluencer.decisions[0]",
-        "Value":  "Affaires intÃ©rieures SI ALLIE POTENTIEL-S vassal"
+        "Value":  "Affaires intÃ©rieures SI CIBLE-S vassal"
     },
     {
         "File":  "militaire_conseillers.json",
         "Path":  "kouroultai.selonEtats.aInfluencer.decisions[1]",
-        "Value":  "Explorer les cultures SI AcquÃ©rir des opinions culturelles diffÃ©rentes ET ALLIE POTENTIEL-S culture diffÃ©rente"
+        "Value":  "Explorer les cultures SI AcquÃ©rir des opinions culturelles diffÃ©rentes ET CIBLE-S culture diffÃ©rente"
     },
     {
         "File":  "militaire_conseillers.json",
@@ -10757,7 +10757,7 @@
     {
         "File":  "militaire_conseillers.json",
         "Path":  "marechal.selonEtats.aInfluencer.decisions[0]",
-        "Value":  "Augmenter le contrÃ´le comtal SI Augmentation de l\u0027opinion du baron ALLIE POTENTIEL-S"
+        "Value":  "Augmenter le contrÃ´le comtal SI Augmentation de l\u0027opinion du baron CIBLE-S"
     },
     {
         "File":  "militaire_conseillers.json",
@@ -10972,7 +10972,7 @@
     {
         "File":  "militaire_conseillers.json",
         "Path":  "religieux.selonEtats.aInfluencer.decisions[0]",
-        "Value":  "AmÃ©liorer les relations religieuses SI Augmentation de l\u0027opinion vassale ALLIE POTENTIEL-S"
+        "Value":  "AmÃ©liorer les relations religieuses SI Augmentation de l\u0027opinion vassale CIBLE-S"
     },
     {
         "File":  "militaire_conseillers.json",

@@ -333,7 +333,7 @@
                 "arret": false
             },
             "aInfluencer": {
-                "decisions": ["Accorder une faveur royale SI Augmentation de l'opinion vassale ALLIE POTENTIEL-S"],
+                "decisions": ["Accorder une faveur royale SI Augmentation de l'opinion vassale CIBLE-S"],
                 "arret": false
             },
             "declarationGuerre": {
@@ -428,7 +428,7 @@
                 "arret": false
             },
             "aInfluencer": {
-                "decisions": ["Augmenter le contrôle comtal SI Augmentation de l'opinion du baron ALLIE POTENTIEL-S"],
+                "decisions": ["Augmenter le contrôle comtal SI Augmentation de l'opinion du baron CIBLE-S"],
                 "arret": false
             },
             "recruterChevalier": {
@@ -543,7 +543,7 @@
                 "arret": false
             },
             "aInfluencer": {
-                "decisions": ["Améliorer les relations religieuses SI Augmentation de l'opinion vassale ALLIE POTENTIEL-S"],
+                "decisions": ["Améliorer les relations religieuses SI Augmentation de l'opinion vassale CIBLE-S"],
                 "arret": false
             },
             "religieuxAInfluencer": {
@@ -617,7 +617,7 @@
                 "arret": true
             },
             "aInfluencer": {
-                "decisions": ["Promouvoir l'acceptation culturelle SI Opinion améliorée ALLIE POTENTIEL-S"],
+                "decisions": ["Promouvoir l'acceptation culturelle SI Opinion améliorée CIBLE-S"],
                 "arret": false
             },
             "vassalSOppose": {
@@ -765,9 +765,9 @@
         "defaut": ["Aider l'astronome"],
         "selonEtats": {
             "aInfluencer": {
-                "decisions": ["Affaires intérieures SI ALLIE POTENTIEL-S vassal", "Explorer les cultures SI Acquérir des opinions culturelles différentes ET ALLIE POTENTIEL-S culture différente"],
+                "decisions": ["Affaires intérieures SI CIBLE-S vassal", "Explorer les cultures SI Acquérir des opinions culturelles différentes ET CIBLE-S culture différente"],
                 "modifications": {
-                    "Explorer les cultures": "Explorer les cultures SI NON Perdre une opinion culturelle différente ET ALLIE POTENTIEL-S culture différente"
+                    "Explorer les cultures": "Explorer les cultures SI NON Perdre une opinion culturelle différente ET CIBLE-S culture différente"
                 },
                 "arret": false
             },

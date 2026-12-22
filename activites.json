@@ -1400,7 +1400,7 @@
                 "arret": false
             },
             "aInfluencer": {
-                "decisions": ["Séduire ALLIE POTENTIEL-S", "Abattre une bête"],
+                "decisions": ["Séduire CIBLE-S", "Abattre une bête"],
                 "arret": false
             },
             "survie": {
@@ -1454,6 +1454,54 @@
         }
     }
 ,
+    "feteIntention": {
+        "positionVue": {
+            "categories": ["Activités", "Activités", "Fête", "Intention"],
+            "idElement": "feteIntention",
+            "motLiaison": "SINON"
+        },
+        "options": ["Se détendre", "Encourager la cohésion", "Inciter à rejoindre le bloc", "Renvoyer du bloc"],
+        "optionsCommentaires": [
+            "Se détendre +Diminuer Stress //0",
+            "Encourager la cohésion //1",
+            "Inciter à rejoindre le bloc +opinion autre Chef de Maison,Alliance //2",
+            "Renvoyer du bloc +autre Chef de Maison Adversaire //3"
+        ],
+        "siRien": ["Encourager la cohésion"],
+        "defaut": ["Encourager la cohésion"],
+        "selonEtats": {
+            "guerre":              { "decisions": ["Renvoyer du bloc SI ADVERSAIRE-S autre Chef de Maison"], "arret": false },
+            "declarationGuerre":   { "decisions": ["Inciter à rejoindre le bloc SI CIBLE-S autre Chef de Maison", "Renvoyer du bloc SI ADVERSAIRE-S autre Chef de Maison"], "arret": false },
+            "revenu":              { "arret": false },
+            "controle":            { "arret": false },
+            "assassinat":          { "arret": false },
+            "succession":          { "arret": false },
+            "religieuxAInfluencer":{ "decisions": ["Inciter à rejoindre le bloc SI CONSEILLER RELIGIEUX autre Chef de Maison"], "arret": false },
+            "aInfluencer":         { "decisions": ["Inciter à rejoindre le bloc SI CIBLE-S autre Chef de Maison"], "arret": false },
+            "hamecon":             { "arret": false },
+            "recruterChevalier":   { "arret": false },
+            "chevalierPartisan":   { "arret": false },
+            "proclame":            { "arret": false },
+            "stress":              { "decisions": ["Se détendre"], "arret": true },
+            "prestige":            { "arret": false },
+            "enfant":              { "decisions": ["Se détendre"], "arret": true },
+            "piete":               { "arret": false },
+            "denoncer":            { "arret": false },
+            "demande":             { "decisions": ["Inciter à rejoindre le bloc SI MECENE-S autre Chef de Maison"], "arret": false },
+            "agent":               { "decisions": ["Inciter à rejoindre le bloc SI AGENT-S autre Chef de Maison"], "arret": false },
+            "conseiller":          { "arret": false },
+            "factionPop":          { "arret": false },
+            "vassalAInfluencer":   { "decisions": ["Inciter à rejoindre le bloc SI FACTIEUX-S autre Chef de Maison"], "arret": false },
+            "vassal":              { "decisions": ["Inciter à rejoindre le bloc SI VASSAL PUISSANT autre Chef de Maison"], "arret": false },
+            "domaine":             { "arret": false },
+            "cultInnov":           { "arret": false },
+            "prison":              { "decisions": ["Inciter à rejoindre le bloc SI PRISONNIER-S autre Chef de Maison"], "arret": false },
+            "survie":              { "decisions": ["Se détendre"], "arret": true },
+            "successionChaos":     { "arret": false },
+            "tributaire":          { "arret": false },
+            "troupeau":            { "arret": false }
+        }
+    },
     "feteCamp": {
         "positionVue": {
             "categories": ["Activités", "Activités", "Fête de camp"],
@@ -1487,7 +1535,7 @@
             "troupeau": { "decisions": [], "arret": true },
             "tributaire": { "decisions": [], "arret": true },
             "aInfluencer": { 
-                "decisions": ["Nouer une amitié ALLIE POTENTIEL-S"], "arret": false },
+                "decisions": ["Nouer une amitié CIBLE-S"], "arret": false },
             "recruterChevalier": { "decisions": [], "arret": true },
             "chevalierPartisan": { "decisions":["Conversation au coin du feu"],"arret": false },
             "proclame": { "decisions": [], "arret": true },
@@ -1654,7 +1702,7 @@
             "controle":            { "decisions": ["Amassage de savoirs"], "arret": true },
             "assassinat":          { "decisions": ["Amassage de savoirs"], "arret": true },
             "succession":          { "decisions": ["A DEFINIR"], "arret": true },
-            "aInfluencer":         { "decisions": ["Curiosité SI ALLIE POTENTIEL-S autre culture", "Amassage de savoirs"], "arret": true },
+            "aInfluencer":         { "decisions": ["Curiosité SI CIBLE-S autre culture", "Amassage de savoirs"], "arret": true },
             "hamecon":             { "decisions": ["Amassage de savoirs"], "arret": true },
             "recruterChevalier":   { "decisions": ["Curiosité"], "arret": true },
             "chevalierPartisan":   { "decisions": ["Curiosité"], "arret": true },

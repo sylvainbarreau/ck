@@ -43,7 +43,7 @@ Objectif: maximiser la lisibilité front et la stabilité des comparaisons sensi
 
 - activites.json | activChasse.selonEtats.agent.decisions[0] | Séduire AGENT-S
 - activites.json | activChasse.selonEtats.agent.decisions[1] | Abattre une bête
-- activites.json | activChasse.selonEtats.aInfluencer.decisions[0] | Séduire ALLIE POTENTIEL-S
+- activites.json | activChasse.selonEtats.aInfluencer.decisions[0] | Séduire CIBLE-S
 - activites.json | activChasse.selonEtats.aInfluencer.decisions[1] | Abattre une bête
 - activites.json | activChasse.selonEtats.assassinat.decisions[0] | Tuer DANS LA SUCCESSION-S
 - activites.json | activChasse.selonEtats.controle.decisions[0] | Réussi
@@ -81,7 +81,7 @@ Objectif: maximiser la lisibilité front et la stabilité des comparaisons sensi
 - activites.json | activChasse.selonEtats.vassalSOppose.decisions[0] | Séduire VASSAL-S
 - activites.json | activMonum.selonEtats.agent.decisions[0] | Curiosité SI AGENT-S autre culture
 - activites.json | activMonum.selonEtats.agent.decisions[1] | Amassage de savoirs
-- activites.json | activMonum.selonEtats.aInfluencer.decisions[0] | Curiosité SI ALLIE POTENTIEL-S autre culture
+- activites.json | activMonum.selonEtats.aInfluencer.decisions[0] | Curiosité SI CIBLE-S autre culture
 - activites.json | activMonum.selonEtats.aInfluencer.decisions[1] | Amassage de savoirs
 - activites.json | activMonum.selonEtats.assassinat.decisions[0] | Amassage de savoirs
 - activites.json | activMonum.selonEtats.chevalierPartisan.decisions[0] | Curiosité
@@ -212,7 +212,7 @@ Objectif: maximiser la lisibilité front et la stabilité des comparaisons sensi
 - activites.json | chasseType.selonEtats.agent.decisions[1] | Nerge
 - activites.json | chasseType.selonEtats.agent.decisions[2] | Chasse SI sexe martial
 - activites.json | chasseType.selonEtats.agent.decisions[3] | Fauconnerie
-- activites.json | chasseType.selonEtats.aInfluencer.decisions[0] | Fauconnerie SI ALLIE POTENTIEL-S attiré
+- activites.json | chasseType.selonEtats.aInfluencer.decisions[0] | Fauconnerie SI CIBLE-S attiré
 - activites.json | chasseType.selonEtats.controle.decisions[0] | Nerge
 - activites.json | chasseType.selonEtats.cultInnov.decisions[0] | Fauconnerie
 - activites.json | chasseType.selonEtats.declarationGuerre.decisions[0] | Nerge
@@ -258,7 +258,7 @@ Objectif: maximiser la lisibilité front et la stabilité des comparaisons sensi
 - activites.json | chasseType.selonEtats.vassalAInfluencer.decisions[0] | Fauconnerie SI FACTIEUX attiré
 - activites.json | chasseType.selonEtats.vassalAInfluencer.decisions[1] | Nerge
 - activites.json | feteCamp.selonEtats.agent.decisions[0] | Nouer une amitié AGENT-S
-- activites.json | feteCamp.selonEtats.aInfluencer.decisions[0] | Nouer une amitié ALLIE POTENTIEL-S
+- activites.json | feteCamp.selonEtats.aInfluencer.decisions[0] | Nouer une amitié CIBLE-S
 - activites.json | feteCamp.selonEtats.chevalierPartisan.decisions[0] | Conversation au coin du feu
 - activites.json | feteCamp.selonEtats.demande.decisions[0] | Nouer une amitié MECENE-S
 - activites.json | feteCamp.selonEtats.enfant.decisions[0] | Nouer une amitié ADOPTE POTENTIEL-S
@@ -693,7 +693,7 @@ Objectif: maximiser la lisibilité front et la stabilité des comparaisons sensi
 - activites.json | univMat.selonEtats.vassal.decisions[0] | Bibliothèque
 - activites.json | univMat.selonEtats.vassalAInfluencer.decisions[0] | Bibliothèque
 - activites_grandioses.json | activCouro.selonEtats.agent.decisions[0] | Être témoin
-- activites_grandioses.json | activCouro.selonEtats.aInfluencer.decisions[0] | Être témoin SI ALLIE POTENTIEL-S culture différente
+- activites_grandioses.json | activCouro.selonEtats.aInfluencer.decisions[0] | Être témoin SI CIBLE-S culture différente
 - activites_grandioses.json | activCouro.selonEtats.assassinat.decisions[0] | Perturber les loyalistes SI DANS LA LIGNE DE SUCCESSION
 - activites_grandioses.json | activCouro.selonEtats.controle.decisions[0] | Plaider la cause du domaine
 - activites_grandioses.json | activCouro.selonEtats.cultInnov.decisions[0] | Profiter des avantages SI NON chef culturel
@@ -760,8 +760,8 @@ Objectif: maximiser la lisibilité front et la stabilité des comparaisons sensi
 - activites_grandioses.json | luxe.selonEtats.vassalSOppose.decisions[3] | Biens de luxe essentiels
 - activites_grandioses.json | luxe.successionChaos.decisions[0] | A DEFINIR
 - activites_grandioses.json | mariage.selonEtats.agent.decisions[0] | Séduire AGENT-S
-- activites_grandioses.json | mariage.selonEtats.aInfluencer.decisions[0] | Diplomatie ALLIE POTENTIEL-S
-- activites_grandioses.json | mariage.selonEtats.aInfluencer.decisions[1] | Séduire ALLIE POTENTIEL-S
+- activites_grandioses.json | mariage.selonEtats.aInfluencer.decisions[0] | Diplomatie CIBLE-S
+- activites_grandioses.json | mariage.selonEtats.aInfluencer.decisions[1] | Séduire CIBLE-S
 - activites_grandioses.json | mariage.selonEtats.assassinat.decisions[0] | Tuer DANS LA SUCCESSION-S
 - activites_grandioses.json | mariage.selonEtats.conseiller.decisions[0] | Faiseur de mariages
 - activites_grandioses.json | mariage.selonEtats.declarationGuerre.decisions[0] | Faiseur de mariages
@@ -872,8 +872,8 @@ Objectif: maximiser la lisibilité front et la stabilité des comparaisons sensi
 - activites_grandioses.json | mariageNourr.selonEtats.agent.decisions[0] | Repas gargantuesque
 - activites_grandioses.json | mariageNourr.selonEtats.agent.decisions[1] | Festin généreux
 - activites_grandioses.json | mariageNourr.selonEtats.agent.decisions[2] | Fête modeste
-- activites_grandioses.json | mariageNourr.selonEtats.aInfluencer.decisions[0] | Repas gargantuesque SI ALLIE POTENTIEL-S invité
-- activites_grandioses.json | mariageNourr.selonEtats.aInfluencer.decisions[1] | Festin généreux SI ALLIE POTENTIEL-S invité
+- activites_grandioses.json | mariageNourr.selonEtats.aInfluencer.decisions[0] | Repas gargantuesque SI CIBLE-S invité
+- activites_grandioses.json | mariageNourr.selonEtats.aInfluencer.decisions[1] | Festin généreux SI CIBLE-S invité
 - activites_grandioses.json | mariageNourr.selonEtats.aInfluencer.decisions[2] | Fête modeste
 - activites_grandioses.json | mariageNourr.selonEtats.conseiller.decisions[0] | A DEFINIR
 - activites_grandioses.json | mariageNourr.selonEtats.cultInnov.decisions[0] | A DEFINIR
@@ -1120,8 +1120,8 @@ Objectif: maximiser la lisibilité front et la stabilité des comparaisons sensi
 - gestion_complots.json | compHostile.selonEtats.vassalAInfluencer.decisions[2] | Voler un artefact
 - gestion_complots.json | compPolitique.selonEtats.agent.decisions[0] | Famille ingrate AGENT-S
 - gestion_complots.json | compPolitique.selonEtats.agent.decisions[1] | Favoriser la légitimité AGENT-S
-- gestion_complots.json | compPolitique.selonEtats.aInfluencer.decisions[0] | Famille ingrate OU Consolider la base du pouvoir ALLIE POTENTIEL-S
-- gestion_complots.json | compPolitique.selonEtats.aInfluencer.decisions[1] | Favoriser la légitimité ALLIE POTENTIEL-S
+- gestion_complots.json | compPolitique.selonEtats.aInfluencer.decisions[0] | Famille ingrate OU Consolider la base du pouvoir CIBLE-S
+- gestion_complots.json | compPolitique.selonEtats.aInfluencer.decisions[1] | Favoriser la légitimité CIBLE-S
 - gestion_complots.json | compPolitique.selonEtats.assassinat.decisions[0] | Destitution
 - gestion_complots.json | compPolitique.selonEtats.enfant.decisions[0] | Famille ingrate CHEF DE FOI SI divorce
 - gestion_complots.json | compPolitique.selonEtats.enfant.decisions[1] | Consolider la base du pouvoir CHEF DE FOI SI divorce
@@ -1161,9 +1161,9 @@ Objectif: maximiser la lisibilité front et la stabilité des comparaisons sensi
 - gestion_complots.json | influence.selonEtats.agent.decisions[0] | Influencer AGENT-S
 - gestion_complots.json | influence.selonEtats.agent.decisions[1] | Séduire AGENT-S
 - gestion_complots.json | influence.selonEtats.agent.decisions[2] | Apprendre la langue AGENT-S
-- gestion_complots.json | influence.selonEtats.aInfluencer.decisions[0] | Influencer ALLIE POTENTIEL-S
-- gestion_complots.json | influence.selonEtats.aInfluencer.decisions[1] | Séduire ALLIE POTENTIEL-S
-- gestion_complots.json | influence.selonEtats.aInfluencer.decisions[2] | Apprendre la langue ALLIE POTENTIEL-S
+- gestion_complots.json | influence.selonEtats.aInfluencer.decisions[0] | Influencer CIBLE-S
+- gestion_complots.json | influence.selonEtats.aInfluencer.decisions[1] | Séduire CIBLE-S
+- gestion_complots.json | influence.selonEtats.aInfluencer.decisions[2] | Apprendre la langue CIBLE-S
 - gestion_complots.json | influence.selonEtats.chevalierPartisan.decisions[0] | Faire la cour AMANT-S SI chevalier possible ET hors camp > �me soeur
 - gestion_complots.json | influence.selonEtats.chevalierPartisan.decisions[1] | Influencer AMI-S SI chevalier possible ET hors camp > meilleur ami
 - gestion_complots.json | influence.selonEtats.chevalierPartisan.decisions[2] | Influencer AMANT-S SI chevalier possible ET hors camp > �me soeur
@@ -1295,8 +1295,8 @@ Objectif: maximiser la lisibilité front et la stabilité des comparaisons sensi
 - gestion_decisions.json | decisions.selonEtats.agent.decisions[8] | Contrôle SI <100
 - gestion_decisions.json | decisions.selonEtats.agent.decisions[9] | Prospérité comtale
 - gestion_decisions.json | decisions.selonEtats.agent.decisions[9] | Prospérité comtale
-- gestion_decisions.json | decisions.selonEtats.aInfluencer.decisions[0] | Opinion ALLIE POTENTIEL-S
-- gestion_decisions.json | decisions.selonEtats.aInfluencer.decisions[0] | Opinion ALLIE POTENTIEL-S
+- gestion_decisions.json | decisions.selonEtats.aInfluencer.decisions[0] | Opinion CIBLE-S
+- gestion_decisions.json | decisions.selonEtats.aInfluencer.decisions[0] | Opinion CIBLE-S
 - gestion_decisions.json | decisions.selonEtats.aInfluencer.decisions[1] | Diplomatie
 - gestion_decisions.json | decisions.selonEtats.aInfluencer.decisions[1] | Diplomatie
 - gestion_decisions.json | decisions.selonEtats.aInfluencer.decisions[2] | Intrigue
@@ -1375,8 +1375,8 @@ Objectif: maximiser la lisibilité front et la stabilité des comparaisons sensi
 - gestion_decisions.json | decisions.selonEtats.denoncer.decisions[1] | Renommée
 - gestion_decisions.json | decisions.selonEtats.denoncer.decisions[2] | secret SI Atout "Je suis bien en comparaison"
 - gestion_decisions.json | decisions.selonEtats.denoncer.decisions[2] | secret SI Atout "Je suis bien en comparaison"
-- gestion_decisions.json | decisions.selonEtats.dirigeantAInfluencer.decisions[0] | Opinion ALLIE POTENTIEL-S
-- gestion_decisions.json | decisions.selonEtats.dirigeantAInfluencer.decisions[0] | Opinion ALLIE POTENTIEL-S
+- gestion_decisions.json | decisions.selonEtats.dirigeantAInfluencer.decisions[0] | Opinion CIBLE-S
+- gestion_decisions.json | decisions.selonEtats.dirigeantAInfluencer.decisions[0] | Opinion CIBLE-S
 - gestion_decisions.json | decisions.selonEtats.dirigeantAInfluencer.decisions[1] | Diplomatie
 - gestion_decisions.json | decisions.selonEtats.dirigeantAInfluencer.decisions[1] | Diplomatie
 - gestion_decisions.json | decisions.selonEtats.dirigeantAInfluencer.decisions[2] | Intrigue
@@ -1991,7 +1991,7 @@ Objectif: maximiser la lisibilité front et la stabilité des comparaisons sensi
 - gestion_prison.json | prison.selonEtats.vassalAInfluencer.decisions[1] | Castrer le prisonnier
 - gestion_prison.json | prison.selonEtats.vassalAInfluencer.decisions[2] | Exécuter SI Redoutabilité
 - gestion_regence.json | regence.selonEtats.agent.decisions[0] | Remplir les coffres
-- gestion_regence.json | regence.selonEtats.aInfluencer.decisions[0] | Promouvoir l'autorité SI ALLIE POTENTIEL-S conseiller
+- gestion_regence.json | regence.selonEtats.aInfluencer.decisions[0] | Promouvoir l'autorité SI CIBLE-S conseiller
 - gestion_regence.json | regence.selonEtats.conseiller.decisions[0] | Gonfler les rangs
 - gestion_regence.json | regence.selonEtats.declarationGuerre.decisions[0] | Gonfler les rangs
 - gestion_regence.json | regence.selonEtats.factionFoi.decisions[0] | Promouvoir l'autorité
@@ -2009,7 +2009,7 @@ Objectif: maximiser la lisibilité front et la stabilité des comparaisons sensi
 - gestion_regence.json | regence.selonEtats.vassalAInfluencer.decisions[0] | Promouvoir l'autorité
 - gestion_regence.json | regence.selonEtats.vassalSOppose.decisions[0] | Promouvoir l'autorité
 - militaire_conseillers.json | chancelier.selonEtats.agent.decisions[0] | Gérer les affaires étrangères
-- militaire_conseillers.json | chancelier.selonEtats.aInfluencer.decisions[0] | Accorder une faveur royale SI Augmentation de l'opinion vassale ALLIE POTENTIEL-S
+- militaire_conseillers.json | chancelier.selonEtats.aInfluencer.decisions[0] | Accorder une faveur royale SI Augmentation de l'opinion vassale CIBLE-S
 - militaire_conseillers.json | chancelier.selonEtats.cultInnov.decisions[0] | Gérer les affaires étrangères SI NON Chef culturel
 - militaire_conseillers.json | chancelier.selonEtats.declarationGuerre.decisions[0] | Gérer les affaires intérieures SI Contrat vassalique amélioré
 - militaire_conseillers.json | chancelier.selonEtats.denoncer.decisions[0] | Gérer les affaires étrangères
@@ -2077,7 +2077,7 @@ Objectif: maximiser la lisibilité front et la stabilité des comparaisons sensi
 - militaire_conseillers.json | intendant.selonEtats.agent.decisions[0] | Promouvoir l'acceptation culturelle SI Opinion améliorée vassal direct ou courtisan ou invité CIBLE-S
 - militaire_conseillers.json | intendant.selonEtats.agent.decisions[1] | Convaincre le territoire de jure SI Gain de prestige
 - militaire_conseillers.json | intendant.selonEtats.agent.decisions[2] | Gérer les possessions
-- militaire_conseillers.json | intendant.selonEtats.aInfluencer.decisions[0] | Promouvoir l'acceptation culturelle SI Opinion améliorée ALLIE POTENTIEL-S
+- militaire_conseillers.json | intendant.selonEtats.aInfluencer.decisions[0] | Promouvoir l'acceptation culturelle SI Opinion améliorée CIBLE-S
 - militaire_conseillers.json | intendant.selonEtats.controle.decisions[0] | Augmenter la prospérité comtale SI Contrôle accru
 - militaire_conseillers.json | intendant.selonEtats.cultInnov.decisions[0] | Promouvoir la culture SI NON Chef culturel
 - militaire_conseillers.json | intendant.selonEtats.declarationGuerre.decisions[0] | Augmenter la prospérité comtale
@@ -2164,8 +2164,8 @@ Objectif: maximiser la lisibilité front et la stabilité des comparaisons sensi
 - militaire_conseillers.json | kouroultai.selonEtats.agent.decisions[1] | Explorer les cultures SI Acquérir des opinions culturelles différentes ET vassal direct ou courtisan ou invité CIBLE culture différente
 - militaire_conseillers.json | kouroultai.selonEtats.agent.decisions[2] | Organiser des pillages
 - militaire_conseillers.json | kouroultai.selonEtats.agent.decisions[3] | Aider l'astronome
-- militaire_conseillers.json | kouroultai.selonEtats.aInfluencer.decisions[0] | Affaires intérieures SI ALLIE POTENTIEL-S vassal
-- militaire_conseillers.json | kouroultai.selonEtats.aInfluencer.decisions[1] | Explorer les cultures SI Acquérir des opinions culturelles différentes ET ALLIE POTENTIEL-S culture différente
+- militaire_conseillers.json | kouroultai.selonEtats.aInfluencer.decisions[0] | Affaires intérieures SI CIBLE-S vassal
+- militaire_conseillers.json | kouroultai.selonEtats.aInfluencer.decisions[1] | Explorer les cultures SI Acquérir des opinions culturelles différentes ET CIBLE-S culture différente
 - militaire_conseillers.json | kouroultai.selonEtats.controle.decisions[0] | Augmenter le contrôle
 - militaire_conseillers.json | kouroultai.selonEtats.cultInnov.decisions[0] | Explorer les cultures
 - militaire_conseillers.json | kouroultai.selonEtats.cultInnov.decisions[1] | Organiser des pillages SI Gagnez du prestige
@@ -2192,7 +2192,7 @@ Objectif: maximiser la lisibilité front et la stabilité des comparaisons sensi
 - militaire_conseillers.json | kouroultai.selonEtats.vassalAInfluencer.decisions[1] | Explorer les cultures SI Acquérir des opinions culturelles différentes ET VASSAL-S culture différente
 - militaire_conseillers.json | marechal.selonEtats.agent.decisions[0] | Augmenter le contrôle comtal vassal direct CIBLE-S SI Augmentation de l'opinion du baron
 - militaire_conseillers.json | marechal.selonEtats.agent.decisions[1] | Augmenter le contrôle comtal
-- militaire_conseillers.json | marechal.selonEtats.aInfluencer.decisions[0] | Augmenter le contrôle comtal SI Augmentation de l'opinion du baron ALLIE POTENTIEL-S
+- militaire_conseillers.json | marechal.selonEtats.aInfluencer.decisions[0] | Augmenter le contrôle comtal SI Augmentation de l'opinion du baron CIBLE-S
 - militaire_conseillers.json | marechal.selonEtats.conseiller.decisions[0] | Former les commandants
 - militaire_conseillers.json | marechal.selonEtats.controle.decisions[0] | Augmenter le contrôle comtal
 - militaire_conseillers.json | marechal.selonEtats.declarationGuerre.decisions[0] | Augmenter le contrôle comtal
@@ -2235,7 +2235,7 @@ Objectif: maximiser la lisibilité front et la stabilité des comparaisons sensi
 - militaire_conseillers.json | militaireAuto.selonEtats.vassalAInfluencer.decisions[0] | Automatisé
 - militaire_conseillers.json | religieux.selonEtats.agent.decisions[0] | Convertir le comté SI Augmentation de la prospérité comtale
 - militaire_conseillers.json | religieux.selonEtats.agent.decisions[1] | Améliorer les relations religieuses
-- militaire_conseillers.json | religieux.selonEtats.aInfluencer.decisions[0] | Améliorer les relations religieuses SI Augmentation de l'opinion vassale ALLIE POTENTIEL-S
+- militaire_conseillers.json | religieux.selonEtats.aInfluencer.decisions[0] | Améliorer les relations religieuses SI Augmentation de l'opinion vassale CIBLE-S
 - militaire_conseillers.json | religieux.selonEtats.declarationGuerre.decisions[0] | Convertir le comté SI Augmentation des levées comtales
 - militaire_conseillers.json | religieux.selonEtats.declarationGuerre.decisions[1] | Convertir le comté SI Augmentation de la prospérité comtale
 - militaire_conseillers.json | religieux.selonEtats.enfant.decisions[0] | Améliorer les relations religieuses SI divorce

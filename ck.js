@@ -331,7 +331,7 @@ function chancelier(p, t=new Array(), o=null) {
             t.push(new Set().add(o[2]+' SI '+effets[2][2]));
             return chancelier(p.slice(1), t, o); 
         case 'aInfluencer': // (alliance) opinion, Diplomatie, Intrigue, Or
-            t.push(new Set().add(o[0]+" SI "+effets[0][1]+" OU "+effets[2][3]+" ALLIE POTENTIEL-S"));
+            t.push(new Set().add(o[0]+" SI "+effets[0][1]+" OU "+effets[2][3]+" CIBLE-S"));
             t.push(new Set().add(o[2]+" SI "+effets[2][2]));
             return chancelier(p.slice(1), t, o);
             case 'declarationGuerre':
@@ -413,7 +413,7 @@ function marechal(p, t=new Array(), o=null) {
             t.push(new Set().add(o[1]));
             return marechal(p.slice(1), t, o);
             case 'aInfluencer': // (alliance) opinion, Diplomatie, Intrigue, Or
-            t.push(new Set().add(o[1]+' SI '+effets[1][0]+" ALLIE POTENTIEL-S"));
+            t.push(new Set().add(o[1]+' SI '+effets[1][0]+" CIBLE-S"));
             t.push(new Set().add(o[1]));
             return marechal(p.slice(1), t, o);
             case 'recruterChevalier':
@@ -507,7 +507,7 @@ function religieux(p, t=new Array(), o=null) {
         t.push(new Set().add(o[1]+' SI '+effets[1][0]));
             return religieux(p.slice(1), t, o);
     case 'aInfluencer': // (alliance) opinion, Diplomatie, Intrigue, Or
-        t.push(new Set().add(o[2]+' SI '+effets[2][0]+" ALLIE POTENTIEL-S"));
+        t.push(new Set().add(o[2]+' SI '+effets[2][0]+" CIBLE-S"));
         t.push(new Set().add(o[1]+' SI '+effets[1][0]));
         return religieux(p.slice(1), t, o);
     case 'religieuxAInfluencer':
@@ -582,7 +582,7 @@ function intendant(p, t=new Array(), o=null) {
             t.push(new Set().add(o[3]));
             return t;
         case 'aInfluencer': // (alliance) opinion, Diplomatie, Intrigue, Or
-           t.push(new Set().add(o[0]+" SI "+effets[0][2]+" ALLIE POTENTIEL-S"));
+           t.push(new Set().add(o[0]+" SI "+effets[0][2]+" CIBLE-S"));
             t.push(new Set().add(o[3]));
             return t;
             case 'vassalSOppose':
@@ -1191,9 +1191,9 @@ function influence(p, t=new Array(), o=null) {
             t.push(eVassal);
             return influence(p.slice(1), t, o);
         case 'aInfluencer': // (alliance) opinion, Diplomatie, Intrigue, Or
-            t.push(new Set().add(o[0]+" ALLIE POTENTIEL-S"));
-            t.push(new Set().add(o[2]+" ALLIE POTENTIEL-S"));
-            t.push(new Set().add(o[4]+" ALLIE POTENTIEL-S"));
+            t.push(new Set().add(o[0]+" CIBLE-S"));
+            t.push(new Set().add(o[2]+" CIBLE-S"));
+            t.push(new Set().add(o[4]+" CIBLE-S"));
             return influence(p.slice(1), t, o);
             /*case 'pertesTerres':*/
         case 'enfant': // SI aventurier : Prestige, opinion, Or adopté SINON procréer ; survivre
@@ -1515,9 +1515,9 @@ function compPolitique(p, t=new Array(), o=null) {
             t.push(new Set().add(o[7]+" AGENT-S"));
             return compPolitique(p.slice(1), t, o);
         case 'aInfluencer': // (alliance) opinion, Diplomatie, Intrigue, Or
-            t.push(new Set().add(o[9]+" OU "+o[2]+" ALLIE POTENTIEL-S"));
+            t.push(new Set().add(o[9]+" OU "+o[2]+" CIBLE-S"));
             t.push(new Set().add(o[8]));
-            t.push(new Set().add(o[7]+" ALLIE POTENTIEL-S"));
+            t.push(new Set().add(o[7]+" CIBLE-S"));
             return compPolitique(p.slice(1), t, o);
         case 'perteTerresRevoquer': // accorder titre SINON Prestige (pour autorité couronne) SINON chercher secret,Opinion,Diplomatie,Intrigue,Or,hameçon,Intrigue (pour révoquer)
           let eRevoq=new Set().add(o[9]+" VASSAL A REVOQUER-S");
@@ -1695,7 +1695,7 @@ function decisions(p, t=new Array(), o=null) {
         case 'dirigeantAInfluencer': // Opinion, Diplomatie, Intrigue, Or
         case 'aInfluencer': // (alliance) Opinion, Diplomatie, Intrigue, Or
             let e2=new Set();
-            e2.add("Opinion ALLIE POTENTIEL-S");
+            e2.add("Opinion CIBLE-S");
             e2.add("Diplomatie");
             e2.add("Intrigue");
             e2.add("emprisonner SI Atout \"Sombres connaissances\" ET (NON aventurier OU Outils du tortionnaire)");
@@ -2379,7 +2379,7 @@ function activTournoi(p, t=new Array(), o=null) {
             t.push(new Set().add(o[1]));
             return activTournoi(p.slice(1), t, o);
         case 'aInfluencer': // (alliance) opinion, Diplomatie, Intrigue, Or,
-            t.push(new Set().add(o[4]+" ALLIE POTENTIEL-S"));
+            t.push(new Set().add(o[4]+" CIBLE-S"));
             t.push(new Set().add(o[1]));
             return activTournoi(p.slice(1), t, o);
             case 'conseiller': // recruter
@@ -2588,8 +2588,8 @@ function activMariage(p, t=new Array(), o=null) {
                 t.push(new Set().add(o[2]+" MECENE-S"));
             return activMariage(p.slice(1), t, o);
         case 'aInfluencer': // (alliance) opinion, Diplomatie, Intrigue, Or,
-            t.push(new Set().add(o[3]+" ALLIE POTENTIEL-S"));
-            t.push(new Set().add(o[2]+" ALLIE POTENTIEL-S"));
+            t.push(new Set().add(o[3]+" CIBLE-S"));
+            t.push(new Set().add(o[2]+" CIBLE-S"));
             return activMariage(p.slice(1), t, o);
             case 'survie':
         case 'stress':
@@ -2724,8 +2724,8 @@ function activMariageNourr(p, t=new Array(), o=null) {
     const pp = p[0];
     switch(pp) {
         case 'aInfluencer': // (alliance) opinion, Diplomatie, Intrigue, Or,
-            t.push(new Set().add(o[2]+" SI ALLIE POTENTIEL-S invité"));
-            t.push(new Set().add(o[1]+" SI ALLIE POTENTIEL-S invité"));
+            t.push(new Set().add(o[2]+" SI CIBLE-S invité"));
+            t.push(new Set().add(o[1]+" SI CIBLE-S invité"));
             t.push(new Set().add(o[0]));
             return t;
         case 'declarationGuerre':
@@ -2911,7 +2911,7 @@ function activFestin(p, t=new Array(), o=null) {
             t.push(new Set().add(o[2]+" MECENE-S"));
             return activFestin(p.slice(1), t, o);
         case 'aInfluencer': // (alliance) opinion, Diplomatie, Intrigue, Or,
-            t.push(new Set().add(o[2]+" ALLIE POTENTIEL-S"));
+            t.push(new Set().add(o[2]+" CIBLE-S"));
             return activFestin(p.slice(1), t, o);
             case 'survie':
         case 'stress':
@@ -3143,7 +3143,7 @@ function activFun(p, t=new Array(), o=null) {
             t.push(new Set().add(o[2]+" MECENE-S"));
             return activFun(p.slice(1), t, o);
         case 'aInfluencer': // (alliance) opinion, Diplomatie, Intrigue, Or,
-            t.push(new Set().add(o[2]+" ALLIE POTENTIEL-S"));
+            t.push(new Set().add(o[2]+" CIBLE-S"));
             return activFun(p.slice(1), t, o);
             case 'piete': // Piété, Erudition
             case 'foiChangemt':
@@ -3251,7 +3251,7 @@ function activChasse(p, t=new Array(), o=null) {
                 t.push(new Set().add(o[3]+" MECENE-S"));
                 return activChasse(p.slice(1), t, o);
         case 'aInfluencer': // (alliance) opinion, Diplomatie, Intrigue, Or,
-            t.push(new Set().add(o[3]+" ALLIE POTENTIEL-S"));
+            t.push(new Set().add(o[3]+" CIBLE-S"));
             t.push(new Set().add(o[1]));
             return activChasse(p.slice(1), t, o);
                 case 'survie':
@@ -3436,7 +3436,7 @@ function activRando(p, t=new Array(), o=null) {
         t.push(new Set().add(o[2]+" LUI SI gouvernement administratif"));
             return activRando(p.slice(1), t, o);
             case 'aInfluencer': // (alliance) opinion, Diplomatie, Intrigue, Or,
-            t.push(new Set().add(o[2]+" ALLIE POTENTIEL-S"));
+            t.push(new Set().add(o[2]+" CIBLE-S"));
             return activRando(p.slice(1), t, o);
             case 'succession': // besoin agent //influence SI vassal direct LUI OU courtisan LUI OU invité LUI, Influence, Or, Prestige, hameçon
         case 'influence' : // besoin agent //influence SI vassal direct LUI OU courtisan LUI OU invité LUI, Influence, Or, Prestige, hameçon
@@ -4250,7 +4250,7 @@ function regence(p, t=new Array(), o=null) {
             t.push(new Set().add(o[2]));
             return t;
         case 'aInfluencer': // (alliance) opinion, Diplomatie, Intrigue, Or,
-            t.push(new Set().add(o[2]+" SI ALLIE POTENTIEL-S conseiller"));
+            t.push(new Set().add(o[2]+" SI CIBLE-S conseiller"));
             t.push(new Set().add(o[0]));
             return t;
         case 'agent': // opinion SI vassal direct ou courtisan ou invité CIBLE, (Influence) Or, Prestige, hameçon, Piété (parfois)

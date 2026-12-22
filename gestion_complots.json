@@ -93,9 +93,9 @@
             },
             "aInfluencer": {
                 "decisions": [
-                    "Influencer ALLIE POTENTIEL-S",
-                    "Séduire ALLIE POTENTIEL-S",
-                    "Apprendre la langue ALLIE POTENTIEL-S"
+                    "Influencer CIBLE-S",
+                    "Séduire CIBLE-S",
+                    "Apprendre la langue CIBLE-S"
                 ],
                 "arret": false
             },
@@ -209,8 +209,8 @@
                 "decisions": [],
                 "arret": false,
                 "modifications": {
-                    "Sentinelles renforcées": "Sentinelles renforcées SI ALLIE POTENTIEL-S",
-                    "Garde doublée": "Garde doublée SI ALLIE POTENTIEL-S",
+                    "Sentinelles renforcées": "Sentinelles renforcées SI CIBLE-S",
+                    "Garde doublée": "Garde doublée SI CIBLE-S",
                     "Retrait de la vie publique": "undefined"
                 }
             },
@@ -624,8 +624,8 @@
             },
             "aInfluencer": {
                 "decisions": [
-                    "Famille ingrate OU Consolider la base du pouvoir ALLIE POTENTIEL-S",
-                    "Favoriser la légitimité ALLIE POTENTIEL-S"
+                    "Famille ingrate OU Consolider la base du pouvoir CIBLE-S",
+                    "Favoriser la légitimité CIBLE-S"
                 ],
                 "arret": false
             },

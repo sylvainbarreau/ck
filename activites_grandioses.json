@@ -405,7 +405,7 @@
         ],
         "selonEtats": {
             "aInfluencer": {
-                "decisions": ["Séduire ALLIE POTENTIEL-S", "Triompher"],
+                "decisions": ["Séduire CIBLE-S", "Triompher"],
                 "arret": false
             },
             "recruterChevalier": {
@@ -925,7 +925,7 @@
                 "arret": false
             },
             "aInfluencer": {
-                "decisions": ["Être témoin SI ALLIE POTENTIEL-S culture différente"],
+                "decisions": ["Être témoin SI CIBLE-S culture différente"],
                 "arret": false
             },
             "hamecon": {
@@ -1010,7 +1010,7 @@
         "siRien": ["Se légitimer", "Répandre la légende", "Semer le chaos", "Se détendre"],
         "defaut": ["Se légitimer", "Répandre la légende", "Semer le chaos", "Se détendre"],
         "selonEtats": {
-            "aInfluencer": { "decisions": ["Diplomatie ALLIE POTENTIEL-S", "Séduire ALLIE POTENTIEL-S"], "arret": false },
+            "aInfluencer": { "decisions": ["Diplomatie CIBLE-S", "Séduire CIBLE-S"], "arret": false },
             "recruterChevalier": { "arret": false },
             "chevalierPartisan": { "arret": false },
             "proclame": { "arret": false },
@@ -1102,7 +1102,7 @@
         "siRien": "A DEFINIR",
         "defaut": ["Repas gargantuesque", "Festin généreux", "Fête modeste"],
         "selonEtats": {
-            "aInfluencer": { "decisions": ["Repas gargantuesque SI ALLIE POTENTIEL-S invité", "Festin généreux SI ALLIE POTENTIEL-S invité", "Fête modeste"], "arret": true },
+            "aInfluencer": { "decisions": ["Repas gargantuesque SI CIBLE-S invité", "Festin généreux SI CIBLE-S invité", "Fête modeste"], "arret": true },
             "recruterChevalier": { "arret": false },
             "chevalierPartisan": { "decisions": [], "arret": true },
             "proclame": { "arret": false },
